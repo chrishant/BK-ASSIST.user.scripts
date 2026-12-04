@@ -408,6 +408,66 @@
           "item_name": "HANG TAG LOV",
           "rate": 3,
           "avg": 1
+        },
+        {
+          "category": "LABEL",
+          "type": "MAIN LABEL",
+          "filterText": "MAIN LABEL",
+          "brand": "VARK",
+          "item_id": null,
+          "item_name": "MAIN LABEL VARK",
+          "rate": null,
+          "avg": 1
+        },
+        {
+          "category": "LABEL",
+          "type": "WASH CARE LABEL",
+          "filterText": "WASH CARE LABEL",
+          "brand": "VARK",
+          "item_id": null,
+          "item_name": "WASH CARE LABEL VARK",
+          "rate": null,
+          "avg": 1
+        },
+        {
+          "category": "LABEL",
+          "type": "HANG TAG",
+          "filterText": "TAG",
+          "brand": "VARK",
+          "item_id": null,
+          "item_name": "HANG TAG VARK",
+          "rate": null,
+          "avg": 1
+        },
+        {
+          "category": "LABEL",
+          "type": "MAIN LABEL",
+          "filterText": "MAIN LABEL",
+          "brand": "DIZA",
+          "item_id": null,
+          "item_name": "MAIN LABEL DIZA",
+          "rate": null,
+          "avg": 1
+        },
+        {
+          "category": "LABEL",
+          "type": "WASH CARE LABEL",
+          "filterText": "WASH CARE LABEL",
+          "brand": "DIZA",
+          "item_id": null,
+          "item_name": "WASH CARE LABEL DIZA",
+          "rate": null,
+          "avg": 1
+        },
+        {
+          "category": "LABEL",
+          "type": "HANG TAG",
+          "filterText": "TAG",
+          "brand": "DIZA",
+          "item_id": null,
+          "item_name": "HANG TAG DIZA",
+          "rate": null,
+          "avg": 1
         }
       ]
     }
