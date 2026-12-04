@@ -355,6 +355,63 @@
           "avg": 1
         }
       ]
+    },
+    "WESTSIDE": {
+      "aliases": [
+        "WESTSIDE"
+      ],
+      "defaultBrand": "LOV",
+      "brandSelect": "user",
+      "requireBrand": false,
+      "brands": {
+        "VARK": {},
+        "DIZA": {},
+        "LOV": {}
+      },
+      "common": [
+        {
+          "category": "MAIN LABEL",
+          "filterText": "MAIN LABEL",
+          "brand": "LOV",
+          "type": "MAIN LABEL",
+          "item_id": 68471,
+          "item_name": "MAIN LABEL LOV",
+          "rate": 1.1,
+          "avg": 1
+        },
+        {
+          "category": "WASHCARE LABEL",
+          "filterText": "WASHCARE LABEL",
+          "type": "WASH CARE LABEL",
+          "brand": "LOV",
+          "item_id": 5482,
+          "item_name": "WASH CARE LABEL LOV",
+          "rate": 1,
+          "avg": 1
+        }
+      ],
+      "items": [
+        {
+          "category": "MAIN LABEL",
+          "filterText": "MAIN LABEL",
+          "type": "MAIN LABEL",
+          "brand": "LOV",
+          "item_id": 2274,
+          "item_name": "MAIN LABEL LOV",
+          "rate": 1,
+          "avg": 1
+        },
+        {
+          "category": "TAG",
+          "filterText": "TAG",
+          "type": "HANG TAG",
+          "brand": "LOV",
+          "item_id": 5481,
+          "item_name": "HANG TAG LOV",
+          "rate": 3,
+          "avg": 1
+        }
+      ]
     }
   }
 }
