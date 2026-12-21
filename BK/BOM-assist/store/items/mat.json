@@ -59,15 +59,15 @@
         },
         {
           "category": "LABEL",
-          "type": "WASH CARE LABEL",
+          "type": "WT WASH CARE LABEL",
           "item_id": 11597,
-          "item_name": "WASH CARE LABEL RI",
+          "item_name": "WT WASH CARE LABEL RI",
           "rate": 4,
           "avg": 1
         },
         {
           "category": "LABEL",
-          "type": "SIZE LABEL",
+          "type": "WT SIZE LABEL",
           "filterText": "LABEL",
           "variants": [
             {
@@ -75,7 +75,7 @@
                 "color": "GREY"
               },
               "item_id": 32570,
-              "item_name": "SIZE LABEL RI GREY",
+              "item_name": "WT SIZE LABEL RI GREY",
               "rate": 0.9,
               "avg": 1
             },
@@ -84,7 +84,7 @@
                 "color": "WHITE"
               },
               "item_id": 68576,
-              "item_name": "SIZE LABEL RI WHITE",
+              "item_name": "WT SIZE LABEL RI WHITE",
               "rate": 0.65,
               "avg": 1
             },
@@ -93,7 +93,7 @@
                 "color": "BLACK"
               },
               "item_id": 32569,
-              "item_name": "SIZE LABEL RI BLACK",
+              "item_name": "WT SIZE LABEL RI BLACK",
               "rate": 0.9,
               "avg": 1
             }
@@ -101,7 +101,7 @@
         },
         {
           "category": "LABEL",
-          "type": "COO LABEL",
+          "type": "WT COO LABEL",
           "filterText": "LABEL",
           "variants": [
             {
@@ -109,7 +109,7 @@
                 "color": "GREY"
               },
               "item_id": 64725,
-              "item_name": "COO LABEL RI GREY",
+              "item_name": "WT COO LABEL RI GREY",
               "rate": 0.7,
               "avg": 1
             },
@@ -118,7 +118,7 @@
                 "color": "WHITE"
               },
               "item_id": 64732,
-              "item_name": "COO LABEL RI WHITE",
+              "item_name": "WT COO LABEL RI WHITE",
               "rate": 0.6,
               "avg": 1
             },
@@ -127,7 +127,7 @@
                 "color": "BLACK"
               },
               "item_id": 64658,
-              "item_name": "COO LABEL RI BLACK",
+              "item_name": "WT COO LABEL RI BLACK",
               "rate": 0.9,
               "avg": 1
             }
@@ -135,7 +135,7 @@
         },
         {
           "category": "LABEL",
-          "type": "MAIN LABEL",
+          "type": "WT MAIN LABEL",
           "filterText": "LABEL",
           "variants": [
             {
@@ -144,7 +144,7 @@
                 "color": "GREY"
               },
               "item_id": 64725,
-              "item_name": "MAIN LABEL RI SOME WHERE TO GO GREY",
+              "item_name": "WT MAIN LABEL RI SOME WHERE TO GO GREY",
               "rate": 3.5,
               "avg": 1
             },
@@ -154,7 +154,7 @@
                 "color": "WHITE"
               },
               "item_id": 64732,
-              "item_name": "MAIN LABEL RI RELAXED",
+              "item_name": "WT MAIN LABEL RI RELAXED",
               "rate": 2.2,
               "avg": 1
             },
@@ -164,7 +164,7 @@
                 "color": "BLACK"
               },
               "item_id": 64785,
-              "item_name": "MAIN LABEL RI SOME WHERE TO GO BLACK",
+              "item_name": "WT MAIN LABEL RI SOME WHERE TO GO BLACK",
               "rate": 3.5,
               "avg": 1
             }
@@ -254,11 +254,11 @@
         },
         {
           "category": "LABEL",
-          "type": "WASH CARE LABEL",
+          "type": "WT WASH CARE LABEL",
           "filterText": "LABEL",
           "brand": "LOVE & ROSES",
           "item_id": 5480,
-          "item_name": "WASH CARE LABEL LOVE & ROSES",
+          "item_name": "WT WASH CARE LABEL LOVE & ROSES",
           "rate": 3.6,
           "avg": 1
         }
@@ -266,21 +266,21 @@
       "items": [
         {
           "category": "LABEL",
-          "type": "MAIN LABEL",
+          "type": "WT MAIN LABEL",
           "filterText": "LABEL",
           "brand": "LOVE & ROSES",
           "item_id": 2274,
-          "item_name": "MAIN LABEL LOVE & ROSES",
+          "item_name": "WT MAIN LABEL LOVE & ROSES",
           "rate": 2.6,
           "avg": 1
         },
         {
           "category": "LABEL",
-          "type": "SIZE LABEL",
+          "type": "WT SIZE LABEL",
           "filterText": "LABEL",
           "brand": "LOVE & ROSES",
           "item_id": 5481,
-          "item_name": "SIZE LABEL LOVE & ROSES",
+          "item_name": "WT SIZE LABEL LOVE & ROSES",
           "rate": 1.15,
           "avg": 1
         },
@@ -296,21 +296,21 @@
         },
         {
           "category": "LABEL",
-          "type": "MAIN LABEL",
+          "type": "WT MAIN LABEL",
           "filterText": "LABEL",
           "brand": "RHS",
           "item_id": null,
-          "item_name": "MAIN LABEL RHS",
+          "item_name": "WT MAIN LABEL RHS",
           "rate": 3.42,
           "avg": 1
         },
         {
           "category": "LABEL",
-          "type": "LOOP LABEL",
+          "type": "WT LOOP LABEL",
           "filterText": "LABEL",
           "brand": "RHS",
           "item_id": null,
-          "item_name": "LOOP LABEL RHS",
+          "item_name": "WT LOOP LABEL RHS",
           "rate": 1.98,
           "avg": 1
         },
@@ -326,21 +326,21 @@
         },
         {
           "category": "LABEL",
-          "type": "MAIN LABEL",
+          "type": "WT MAIN LABEL",
           "filterText": "LABEL",
           "brand": "V&A",
           "item_id": null,
-          "item_name": "MAIN LABEL V&A",
+          "item_name": "WT MAIN LABEL V&A",
           "rate": 5,
           "avg": 1
         },
         {
           "category": "LABEL",
-          "type": "LOOP LABEL",
+          "type": "WT LOOP LABEL",
           "filterText": "LABEL",
           "brand": "V&A",
           "item_id": null,
-          "item_name": "LOOP LABEL V&A",
+          "item_name": "WT LOOP LABEL V&A",
           "rate": 2.2,
           "avg": 1
         },
