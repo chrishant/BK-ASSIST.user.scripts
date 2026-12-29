@@ -172,8 +172,8 @@
         },
         {
           "category": "LABEL",
-          "type": "HANG TAG",
-          "filterText": "TAG",
+          "type": "WT HANG TAG",
+          "filterText": "WT HANG TAG",
           "variants": [
             {
               "brand": "RI SOME WHERE TO GO",
@@ -181,7 +181,7 @@
                 "color": "GREY"
               },
               "item_id": 64725,
-              "item_name": "HANG TAG RI SOME WHERE TO GO GREY",
+              "item_name": "WT HANG TAG RI SOME WHERE TO GO GREY",
               "rate": 8.5,
               "avg": 1
             },
@@ -191,7 +191,7 @@
                 "color": "WHITE"
               },
               "item_id": 64732,
-              "item_name": "HANG TAG RI RELAXED",
+              "item_name": "WT HANG TAG RI RELAXED",
               "rate": 4.2,
               "avg": 1
             },
@@ -201,7 +201,7 @@
                 "color": "BLACK"
               },
               "item_id": 65999,
-              "item_name": "HANG TAG RI SOME WHERE TO GO BLACK",
+              "item_name": "WT HANG TAG RI SOME WHERE TO GO BLACK",
               "rate": 8.5,
               "avg": 1
             }
