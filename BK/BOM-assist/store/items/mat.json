@@ -224,31 +224,31 @@
       "common": [
         {
           "category": "STICKER",
-          "type": "CARTON STICKER",
-          "filterText": "STICKER",
+          "type": "WT CARTON STICKER",
+          "filterText": "WT CARTON STICKER",
           "brand": "LOVE & ROSES",
           "item_id": 61486,
-          "item_name": "CARTON STICKER LOVE & ROSES",
+          "item_name": "WT CARTON STICKER LOVE & ROSES",
           "rate": 1.95,
           "avg": 0.07
         },
         {
           "category": "STICKER",
-          "type": "TPT STICKER",
-          "filterText": "STICKER",
+          "type": "WT TPT STICKER",
+          "filterText": "WT TPT STICKER",
           "brand": "LOVE & ROSES",
           "item_id": 61487,
-          "item_name": "TPT STICKER LOVE & ROSES",
+          "item_name": "WT TPT STICKER LOVE & ROSES",
           "rate": 4.65,
           "avg": 0.07
         },
         {
           "category": "STICKER",
-          "type": "BARCODE STICKER",
-          "filterText": "BARCODE STICKER",
+          "type": "WT BARCODE STICKER",
+          "filterText": "WT BARCODE STICKER",
           "brand": "LOVE & ROSES",
           "item_id": 68471,
-          "item_name": "BARCODE STICKER LOVE & ROSES",
+          "item_name": "WT BARCODE STICKER LOVE & ROSES",
           "rate": 1.1,
           "avg": 1
         },
@@ -286,11 +286,11 @@
         },
         {
           "category": "LABEL",
-          "type": "HANG TAG",
-          "filterText": "TAG",
+          "type": "WT HANG TAG",
+          "filterText": "WT HANG TAG",
           "brand": "LOVE & ROSES",
           "item_id": null,
-          "item_name": "HANG TAG LOVE & ROSES",
+          "item_name": "WT HANG TAG LOVE & ROSES",
           "rate": 5.6,
           "avg": 1
         },
@@ -316,11 +316,11 @@
         },
         {
           "category": "LABEL",
-          "type": "HANG TAG",
-          "filterText": "TAG",
+          "type": "WT HANG TAG",
+          "filterText": "WT HANG TAG",
           "brand": "RHS",
           "item_id": null,
-          "item_name": "HANG TAG RHS",
+          "item_name": "WT HANG TAG RHS",
           "rate": 8,
           "avg": 1
         },
@@ -346,11 +346,11 @@
         },
         {
           "category": "LABEL",
-          "type": "HANG TAG",
-          "filterText": "TAG",
+          "type": "WT HANG TAG",
+          "filterText": "WT HANG TAG",
           "brand": "V&A",
           "item_id": null,
-          "item_name": "HANG TAG V&A",
+          "item_name": "WT HANG TAG V&A",
           "rate": 7.5,
           "avg": 1
         }
@@ -369,21 +369,21 @@
       "common": [
         {
           "category": "LABEL",
-          "type": "MAIN LABEL",
-          "filterText": "MAIN LABEL",
+          "type": "WT MAIN LABEL",
+          "filterText": "LABEL",
           "brand": "LOV",
           "item_id": 68471,
-          "item_name": "MAIN LABEL LOV",
-          "rate": 1.1,
+          "item_name": "WT MAIN LABEL LOV",
+          "rate": 1.35,
           "avg": 1
         },
         {
           "category": "LABEL",
-          "type": "WASH CARE LABEL",
-          "filterText": "WASHCARE LABEL",
+          "type": "WT WASH CARE LABEL",
+          "filterText": "LABEL",
           "brand": "LOV",
           "item_id": 5482,
-          "item_name": "WASH CARE LABEL LOV",
+          "item_name": "WT WASH CARE LABEL LOV",
           "rate": 1,
           "avg": 1
         }
@@ -391,81 +391,71 @@
       "items": [
         {
           "category": "LABEL",
-          "type": "MAIN LABEL",
-          "filterText": "MAIN LABEL",
-          "brand": "LOV",
-          "item_id": 2274,
-          "item_name": "MAIN LABEL LOV",
-          "rate": 1,
-          "avg": 1
-        },
-        {
-          "category": "LABEL",
-          "type": "HANG TAG",
-          "filterText": "TAG",
+          "type": "WT HANG TAG",
+          "filterText": "WT HANG TAG",
           "brand": "LOV",
           "item_id": 5481,
-          "item_name": "HANG TAG LOV",
+          "item_name": "WT HANG TAG LOV",
           "rate": 3,
           "avg": 1
         },
         {
           "category": "LABEL",
-          "type": "MAIN LABEL",
-          "filterText": "MAIN LABEL",
+          "type": "WT MAIN LABEL",
+          "filterText": "LABEL",
           "brand": "VARK",
           "item_id": null,
-          "item_name": "MAIN LABEL VARK",
+          "item_name": "WT MAIN LABEL VARK",
           "rate": null,
           "avg": 1
         },
         {
           "category": "LABEL",
-          "type": "WASH CARE LABEL",
-          "filterText": "WASH CARE LABEL",
+          "type": "WT WASH CARE LABEL",
+          "filterText": "WT LABEL",
           "brand": "VARK",
           "item_id": null,
-          "item_name": "WASH CARE LABEL VARK",
+          "item_name": "WT WASH CARE LABEL VARK",
           "rate": null,
           "avg": 1
         },
         {
           "category": "LABEL",
-          "type": "HANG TAG",
-          "filterText": "TAG",
+          "type": "WT HANG TAG",
+          "filterText": "WT HANG TAG",
           "brand": "VARK",
           "item_id": null,
-          "item_name": "HANG TAG VARK",
+          "item_name": "WT HANG TAG VARK",
           "rate": null,
           "avg": 1
         },
         {
           "category": "LABEL",
-          "type": "MAIN LABEL",
-          "filterText": "MAIN LABEL",
+          "type": "WT MAIN LABEL",
+          "filterText": "WT LABEL",
           "brand": "DIZA",
           "item_id": null,
-          "item_name": "MAIN LABEL DIZA",
+          "item_name": "WT MAIN LABEL DIZA",
           "rate": null,
           "avg": 1
         },
         {
           "category": "LABEL",
-          "type": "WASH CARE LABEL",
-          "filterText": "WASH CARE LABEL",
+          "type": "WT WASH CARE LABEL",
+          "filterText": "LABEL",
           "brand": "DIZA",
           "item_id": null,
-          "item_name": "WASH CARE LABEL DIZA",
+          "item_name": "WT WASH CARE LABEL DIZA",
           "rate": null,
           "avg": 1
         },
         {
           "category": "LABEL",
-          "type": "HANG TAG",
-          "filterText": "TAG",
+          "type": "WT HANG TAG",
+          "filterText": "WT HANG TAG",
           "brand": "DIZA",
           "item_id": null,
-          "item_name": "HANG TAG DIZA",
+          "item_name": "WT HANG TAG DIZA",
           "rate": null,
           "avg": 1
         }
