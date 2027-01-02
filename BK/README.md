@@ -18,7 +18,6 @@ fetch('https://raw.githubusercontent.com/chrishant/BK-ASSIST.user.scripts/main/B
 | `#/procurement/receiving` | `receiving.user.js` |
 | `#/procurement/inspection` | `inspection-matpur-DySup.user.js` |
 
-The root `USE-IT.js` file contains the same one-line ANY-BK loader for quick copying.
 
 ## Folders
 
