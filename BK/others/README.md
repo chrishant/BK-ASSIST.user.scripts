@@ -43,3 +43,8 @@ fetch('https://raw.githubusercontent.com/chrishant/BK-ASSIST.user.scripts/main/B
 ```js
 fetch('https://raw.githubusercontent.com/chrishant/BK-ASSIST.user.scripts/main/BK/others/scripts/detector.js').then(r=>r.text()).then(c=>new Function(c+';return detectTechStack')()())
 ```
+
+### Enter Trigger
+```js
+fetch('https://raw.githubusercontent.com/chrishant/BK-ASSIST.user.scripts/main/BK/others/scripts/enter-trigger.js').then(r=>r.text()).then(c=>new Function(c)())
+```

@@ -57,7 +57,6 @@ BK-ASSIST.user.scripts/
 │   ├── po-dynamic.user.js
 │   ├── receiving.user.js
 │   └── inspection-matpur-DySup.user.js
-├── BYWAYS/               Small standalone helper snippets
 └── HASH-KEY/             Access-key data used by scripts
 ```
 
