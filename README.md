@@ -114,6 +114,6 @@ BK-ASSIST.user.scripts/
 
 ## License
 
-Current license: **MIT** — see [`LICENSE`](LICENSE).
+**All rights reserved.** See [`LICENSE`](LICENSE).
 
-Note: this repo contains BK workflow helpers and operational item-master data. If the intention is internal/private use only, MIT is usually too open; consider a private repository or an “All rights reserved” notice instead.
+Viewing this repository does not grant permission to copy, modify, distribute or reuse its contents without prior written permission from the copyright holder.
