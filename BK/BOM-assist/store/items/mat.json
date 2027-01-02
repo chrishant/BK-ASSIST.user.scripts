@@ -22,6 +22,7 @@
       "brands": {
         "RI": {},
         "RI SOME WHERE TO GO": {},
+        "RI KIDS": {},
         "RI RELAXED": {}
       },
       "common": [
@@ -85,6 +86,15 @@
               },
               "item_id": 68576,
               "item_name": "WT SIZE LABEL RI WHITE",
+              "rate": 0.65,
+              "avg": 1
+            },
+            {
+              "options": {
+                "color": "KIDS"
+              },
+              "item_id": 68576,
+              "item_name": "WT SIZE LABEL RI KIDS",
               "rate": 0.65,
               "avg": 1
             },
@@ -159,6 +169,16 @@
               "avg": 1
             },
             {
+              "brand": "RI KIDS",
+              "options": {
+                "color": "KIDS"
+              },
+              "item_id": 64732,
+              "item_name": "WT MAIN LABEL RI KIDS",
+              "rate": 1,
+              "avg": 1
+            },
+            {
               "brand": "RI SOME WHERE TO GO",
               "options": {
                 "color": "BLACK"
@@ -179,6 +199,16 @@
               "brand": "RI SOME WHERE TO GO",
               "options": {
                 "color": "GREY"
+              },
+              "item_id": 64725,
+              "item_name": "WT HANG TAG RI SOME WHERE TO GO GREY",
+              "rate": 8.5,
+              "avg": 1
+            },
+            {
+              "brand": "RI KIDS",
+              "options": {
+                "color": "KIDS"
               },
               "item_id": 64725,
               "item_name": "WT HANG TAG RI SOME WHERE TO GO GREY",
