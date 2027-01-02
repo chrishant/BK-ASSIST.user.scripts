@@ -1,86 +1,69 @@
 # BK-ASSIST.user.scripts
 
-**BK Screens Automation Scripts**
+BlueKaktus (BK) helper scripts for BOM, purchase order, receiving, inspection and material checking.
 
-Lightweight JavaScript automation scripts for BK web operational screens.
-Designed to run directly in the Chrome Developer Console to automate repetitive UI workflows safely.
+## Start here
 
-Purpose
+Most work is inside [`BK/`](BK/README.md).
 
-Automate repetitive actions (Receiving, BOM, Setup screens)
+### ANY-BK: one loader for main BK screens
 
-Reduce manual clicking and scrolling
+Open BK, log in, open browser console, paste this line, and press Enter:
 
-Handle modals and dynamic AngularJS grids
+```js
+fetch('https://raw.githubusercontent.com/chrishant/BK-ASSIST.user.scripts/main/BK/ANY-BK.user.js').then(r=>r.text()).then(c=>new Function(c)())
+```
 
-Improve execution speed without breaking page lifecycle
+`ANY-BK.user.js` checks the current BK URL and injects the matching script:
 
-Environment
+| BK screen URL contains | Script injected |
+| --- | --- |
+| `#/procurement/purchase-order` | `BK/po-dynamic.user.js` |
+| `#/procurement/receiving` | `BK/receiving.user.js` |
+| `#/procurement/inspection` | `BK/inspection-matpur-DySup.user.js` |
 
-**Google Chrome (recommended)**
+### Material Assistant
 
-BK internal web application
+For BOM label/sticker entry:
 
-Run via DevTools → Console
+```js
+fetch('https://raw.githubusercontent.com/chrishant/BK-ASSIST.user.scripts/main/BK/BOM-assist/material-assistant.js').then(r=>r.text()).then(c=>new Function(c)())
+```
 
-**Usage**
+Details: [`BK/BOM-assist/README.md`](BK/BOM-assist/README.md)
 
-Open required BK screen
+### Finder
 
-_Press F12 → Console_
+For checking Job Nos against required label/sticker items and downloading reports:
 
-Paste script and press Enter
+```js
+fetch('https://raw.githubusercontent.com/chrishant/BK-ASSIST.user.scripts/main/BK/Finder/finder-console.js').then(r=>r.text()).then(eval)
+```
 
-**If blocked, type:**
+Details: [`BK/Finder/README.md`](BK/Finder/README.md)
 
-_allow pasting_
+## Repository structure
 
-**Core Capabilities**
+```text
+BK-ASSIST.user.scripts/
+├── README.md
+├── LICENSE
+├── BK/
+│   ├── README.md
+│   ├── ANY-BK.user.js
+│   ├── BOM-assist/       Material Assistant + mat.json item master
+│   ├── Finder/           Finder console panel
+│   ├── others/           Extra helper scripts
+│   ├── po-dynamic.user.js
+│   ├── receiving.user.js
+│   └── inspection-matpur-DySup.user.js
+├── BYWAYS/               Small standalone helper snippets
+└── HASH-KEY/             Access-key data used by scripts
+```
 
-Smart page-ready detection
+## Notes
 
-Dynamic element waiting with timeout
-
-Modal auto-detection and interaction
-
-Controlled execution delay (async/await)
-
-Safe handling of AngularJS ui-grid elements
-
-Performance Notes
-
-Delay timing is adjustable (wait(ms))
-
-Avoid extremely low delays to prevent Angular digest conflicts
-
-Chrome throttles background tabs (keep tab active for full speed)
-
-
-
-**Limitations**
-
-Manual execution only
-
-Breaks if DOM structure changes
-
-Stops on page reload
-
-Dependent on UI selectors
-
-
-
-**Safety**
-
-Frontend-only automation (no backend manipulation)
-
-Simulates user interaction
-
-Test carefully before production use
-
-
-
-
-**Author: Rishant Chaudhary**
-
-**Usage: Internal Automation Only**
-
+- Run loaders only in your logged-in BK tab.
+- Refreshing BK removes injected helpers; paste the loader again to reopen.
+- Scripts act inside the current BK user session and permissions.
+- If Chrome console blocks pasting, type `allow pasting` first.
