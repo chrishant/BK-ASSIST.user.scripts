@@ -34,7 +34,7 @@ BK/
 
 ## Material Assistant
 
-For BOM material entry, use the loader inside `BOM-assist/use-it.js`, or paste:
+For BOM material entry, paste:
 
 ```js
 fetch('https://raw.githubusercontent.com/chrishant/BK-ASSIST.user.scripts/main/BK/BOM-assist/material-assistant.js').then(r=>r.text()).then(c=>new Function(c)())
