@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BK Assist</title>
+<meta name="description" content="BlueKaktus helper scripts for BOM, PO, receiving, inspection and material checking.">
+<style>
+:root{color-scheme:light dark;--bg:#f6f3ee;--card:#fff;--text:#211d19;--muted:#6f675e;--line:#e7ded2;--accent:#6d4bd8;--accent2:#0f766e;--code:#171321;--codeText:#f4efff}
+@media(prefers-color-scheme:dark){:root{--bg:#14110f;--card:#201b17;--text:#f4eee7;--muted:#b8aa9c;--line:#38302a;--accent:#a78bfa;--accent2:#5eead4;--code:#0d0a14;--codeText:#f4efff}}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 15% -10%,rgba(109,75,216,.22),transparent),radial-gradient(800px 450px at 95% 0,rgba(15,118,110,.18),transparent),var(--bg);color:var(--text)}
+.wrap{max-width:1080px;margin:auto;padding:42px 20px 56px}.hero{padding:28px 0 18px}.badge{display:inline-block;padding:6px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:13px;background:var(--card)}
+h1{font-size:clamp(42px,7vw,76px);line-height:.95;margin:18px 0 14px;letter-spacing:-.04em}.sub{font-size:19px;line-height:1.55;color:var(--muted);max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px;margin-top:28px}.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 18px 45px rgba(0,0,0,.07)}
+.card h2{margin:0 0 8px;font-size:24px}.card p{color:var(--muted);line-height:1.55;min-height:72px}.tag{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent2)}
+code{display:block;background:var(--code);color:var(--codeText);padding:14px;border-radius:14px;overflow:auto;white-space:nowrap;font-size:12.5px;margin:16px 0}
+button,a.btn{border:0;border-radius:999px;padding:11px 16px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}button{background:var(--accent);color:white}a.btn{border:1px solid var(--line);color:var(--text);background:transparent;margin-left:8px}
+.note{margin-top:24px;border:1px dashed var(--line);border-radius:20px;padding:18px;color:var(--muted);line-height:1.6;background:color-mix(in srgb,var(--card) 72%,transparent)}
+footer{margin-top:34px;color:var(--muted);font-size:14px}footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main class="wrap">
+<section class="hero">
+<span class="badge">BlueKaktus helper scripts</span>
+<h1>BK Assist</h1>
+<p class="sub">BOM, PO, receiving, inspection and material checking helpers that run inside your logged-in BK tab. Copy a loader, paste it in BK console, press Enter.</p>
+</section>
+<section class="grid">
+<article class="card"><div class="tag">Main loader</div><h2>ANY-BK</h2><p>One loader for main BK screens. It checks the current BK URL and injects the matching PO, receiving or inspection helper.</p><code id="anybk">fetch('https://raw.githubusercontent.com/chrishant/BK-ASSIST.user.scripts/main/BK/ANY-BK.user.js').then(r=&gt;r.text()).then(c=&gt;new Function(c)())</code><button data-copy="anybk">Copy loader</button><a class="btn" href="https://github.com/chrishant/BK-ASSIST.user.scripts/blob/main/BK/README.md">Guide</a></article>
+<article class="card"><div class="tag">BOM entry</div><h2>Material Assistant</h2><p>Buyer, brand, category and colour flow for adding/checking BOM label and sticker items using the shared item master.</p><code id="material">fetch('https://raw.githubusercontent.com/chrishant/BK-ASSIST.user.scripts/main/BK/BOM-assist/material-assistant.js').then(r=&gt;r.text()).then(c=&gt;new Function(c)())</code><button data-copy="material">Copy loader</button><a class="btn" href="https://github.com/chrishant/BK-ASSIST.user.scripts/blob/main/BK/BOM-assist/README.md">Guide</a></article>
+<article class="card"><div class="tag">Checking + reports</div><h2>Finder</h2><p>Paste Job Nos, select buyer/brand/category/colour, tick required items, check BOM entries and download reports.</p><code id="finder">fetch('https://raw.githubusercontent.com/chrishant/BK-ASSIST.user.scripts/main/BK/Finder/finder-console.js').then(r=&gt;r.text()).then(eval)</code><button data-copy="finder">Copy loader</button><a class="btn" href="https://github.com/chrishant/BK-ASSIST.user.scripts/blob/main/BK/Finder/README.md">Guide</a></article>
+</section>
+<div class="note"><strong>How to use:</strong> open BK and log in → press F12 → Console → paste loader → Enter. If Chrome blocks pasting, type <strong>allow pasting</strong> first. Refreshing BK removes injected helpers.</div>
+<footer>Repository: <a href="https://github.com/chrishant/BK-ASSIST.user.scripts">chrishant/BK-ASSIST.user.scripts</a> · All rights reserved.</footer>
+</main>
+<script>
+document.querySelectorAll('[data-copy]').forEach(btn=>btn.addEventListener('click',async()=>{const text=document.getElementById(btn.dataset.copy).textContent;await navigator.clipboard.writeText(text);const old=btn.textContent;btn.textContent='Copied';setTimeout(()=>btn.textContent=old,1400)}));
+</script>
+</body>
+</html>
