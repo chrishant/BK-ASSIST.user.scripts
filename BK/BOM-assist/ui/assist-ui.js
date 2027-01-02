@@ -1,728 +1,492 @@
-(function (_0x47578c, _0x30326) {
-    const a0_0x2de7ac = {
-            _0x16a176: 0xff,
-            _0x2a8aa5: 0x161,
-            _0x19b6a0: 0x14f
-        }, _0x3bfb07 = a0_0x31ab, _0x5f2f4d = _0x47578c();
-    while (!![]) {
-        try {
-            const _0x4797af = -parseInt(_0x3bfb07(0xf7)) / 0x1 + -parseInt(_0x3bfb07(a0_0x2de7ac._0x16a176)) / 0x2 + parseInt(_0x3bfb07(0xbc)) / 0x3 + parseInt(_0x3bfb07(0x167)) / 0x4 + parseInt(_0x3bfb07(a0_0x2de7ac._0x2a8aa5)) / 0x5 + parseInt(_0x3bfb07(0x10d)) / 0x6 + parseInt(_0x3bfb07(a0_0x2de7ac._0x19b6a0)) / 0x7 * (parseInt(_0x3bfb07(0xa9)) / 0x8);
-            if (_0x4797af === _0x30326)
-                break;
-            else
-                _0x5f2f4d['push'](_0x5f2f4d['shift']());
-        } catch (_0x1d6523) {
-            _0x5f2f4d['push'](_0x5f2f4d['shift']());
-        }
+(function () {
+  const _0x1f0708 = window.BKAssist = window.BKAssist || {};
+  _0x1f0708.mountUI = function _0x243b60(_0x581e32) {
+    const {
+      getBuyerBrand: _0x21fe61,
+      getItems: _0x3652dc,
+      getSelectors: _0x5f3b7d,
+      setBrand: _0x2086c3,
+      getBrandMode: _0x14704b,
+      isBrandChosen: _0xa3fbf2,
+      evaluateItems: _0x4759a7,
+      buildPayload: _0x26d84a,
+      runAutomation: _0xb9a61e,
+      normalize: _0x595b62
+    } = _0x581e32;
+    const _0x15ec70 = {
+      sticker: "<path d=\"M15.5 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5L15.5 3Z\"/><path d=\"M15 3v6h6\"/><path d=\"M8.5 13h.01\"/><path d=\"M15.5 13h.01\"/><path d=\"M9.5 16.5s.9 1 2.5 1 2.5-1 2.5-1\"/>",
+      label: "<path d=\"M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z\"/><circle cx=\"7.5\" cy=\"7.5\" r=\".6\" fill=\"currentColor\"/>",
+      check: "<path d=\"M20 6 9 17l-5-5\"/>",
+      x: "<path d=\"M18 6 6 18M6 6l12 12\"/>",
+      chevronLeft: "<path d=\"m15 18-6-6 6-6\"/>",
+      search: "<circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m21 21-4.3-4.3\"/>",
+      dots: "<circle cx=\"12\" cy=\"12\" r=\"1\"/><circle cx=\"19\" cy=\"12\" r=\"1\"/><circle cx=\"5\" cy=\"12\" r=\"1\"/>",
+      bang: "<path d=\"M12 6v7\"/><path d=\"M12 17h.01\"/>"
+    };
+    function _0x190c7b(_0x13d0f0, _0x43dec8 = 16) {
+      const _0x4e3ce7 = document.createElement("span");
+      _0x4e3ce7.className = "ico";
+      _0x4e3ce7.innerHTML = "<svg width=\"" + _0x43dec8 + "\" height=\"" + _0x43dec8 + "\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">" + ((_0x15ec70[_0x13d0f0] || "") + "</svg>");
+      return _0x4e3ce7;
     }
-}(a0_0x4ea4, 0x5468b), (function () {
-    const a0_0x81f0d6 = {
-            _0x5d4bfe: 0xc1,
-            _0xf69e1c: 0x139
-        }, a0_0x4c79b9 = {
-            _0x77fcf3: 0x16d,
-            _0x2c4251: 0x164,
-            _0x176fe6: 0x10c,
-            _0x1050c7: 0x101,
-            _0x164e2f: 0x160,
-            _0x33f442: 0x100,
-            _0x5e9352: 0x130,
-            _0x73bd4f: 0xf1,
-            _0x2b9645: 0xac,
-            _0x33d558: 0x145,
-            _0x4e5109: 0xee,
-            _0x4a4607: 0x125,
-            _0x1a77ab: 0x163,
-            _0x4d7d2b: 0xcb,
-            _0x45eb70: 0x16c,
-            _0x4e73f4: 0x14a,
-            _0x2af904: 0x12d,
-            _0x496211: 0x13a,
-            _0x485bbd: 0xb2,
-            _0x329e7a: 0x13f,
-            _0x49cd0e: 0xa2,
-            _0x320154: 0x133,
-            _0x1384f5: 0x141,
-            _0x2d8779: 0x153,
-            _0x48220c: 0x110,
-            _0x3bbc56: 0xe6,
-            _0x1b9115: 0x136,
-            _0x20e010: 0x14c,
-            _0x2fa340: 0xcf,
-            _0x281111: 0x128
-        }, a0_0x211c4e = {
-            _0x5f30a8: 0x163,
-            _0x541281: 0xfb,
-            _0x23e2fb: 0xe3,
-            _0x4c3bf3: 0xf1,
-            _0x47f181: 0xea,
-            _0x416fbd: 0xef,
-            _0x23ec8a: 0xa5,
-            _0x4d9a64: 0xf1
-        }, a0_0x5902ae = {
-            _0x327a20: 0xe8,
-            _0x2ff6fe: 0x117,
-            _0x1655ac: 0xe5,
-            _0x52159d: 0xc4,
-            _0x4b375e: 0x16e,
-            _0x4b33b9: 0xf1,
-            _0x426b7b: 0x144,
-            _0x12ecb3: 0xbf,
-            _0x89ed8c: 0xae,
-            _0x188dd0: 0x154,
-            _0x2ce6c2: 0x122,
-            _0x40e15b: 0xbf,
-            _0x20b6be: 0xf1,
-            _0x41d8a2: 0x146,
-            _0x1ed1db: 0xab,
-            _0x5b3eb0: 0xbd
-        }, a0_0x16b467 = {
-            _0x160f52: 0xe5,
-            _0x1d284f: 0x13e,
-            _0x1b6df4: 0xf1,
-            _0x333719: 0xf1
-        }, a0_0x4371a6 = {
-            _0x1f05c2: 0x158,
-            _0x1c2ec0: 0xd5
-        }, a0_0x19e897 = { _0x3673c6: 0x13a }, a0_0x94a125 = {
-            _0x40f95a: 0xef,
-            _0x4b4672: 0x12b,
-            _0x22517c: 0xbb
-        }, _0x2c7c75 = a0_0x31ab, _0x1f0708 = window[_0x2c7c75(a0_0x81f0d6._0x5d4bfe)] = window[_0x2c7c75(0xc1)] || {};
-    _0x1f0708[_0x2c7c75(a0_0x81f0d6._0xf69e1c)] = function _0x243b60(_0x581e32) {
-        const a0_0x10e359 = {
-                _0x3550fe: 0xe8,
-                _0x52b63a: 0x107,
-                _0x108dc9: 0xc5,
-                _0x2463d5: 0xe9,
-                _0x208500: 0xfe,
-                _0x2f09b5: 0xcd,
-                _0x39d8a8: 0x163,
-                _0x2a47da: 0xfa,
-                _0x247fa2: 0xe5,
-                _0x28b32f: 0xef,
-                _0x373278: 0xf1,
-                _0x22ab8c: 0xf1,
-                _0x3ae612: 0xd8,
-                _0x30e114: 0x11f,
-                _0x833985: 0xfa,
-                _0x5d4fb8: 0x143,
-                _0x4ad3e8: 0xb2,
-                _0x5ce558: 0x105,
-                _0x4945b7: 0x10f,
-                _0x401676: 0x149,
-                _0x27e7a3: 0xb8,
-                _0x4689bb: 0xf1,
-                _0x218220: 0x12f,
-                _0x45b726: 0xf1,
-                _0x3282ad: 0xca,
-                _0xf0192: 0x16e,
-                _0x19207a: 0xf1,
-                _0x271927: 0xf1,
-                _0x5bc384: 0xa6,
-                _0x53b7aa: 0xfe,
-                _0x7942df: 0x16b,
-                _0x2764a3: 0xf4,
-                _0x4ef2ff: 0xe3,
-                _0x403b4d: 0xf1,
-                _0x3f43b2: 0xb5,
-                _0x48784d: 0x142,
-                _0x3f8e78: 0xf1,
-                _0x48e83e: 0xf9,
-                _0x14bf04: 0x14d
-            }, a0_0x1ed2f5 = { _0xdf7b73: 0x168 }, a0_0x263318 = {
-                _0x473cbd: 0x11a,
-                _0x3c60a5: 0x10b,
-                _0x301cd6: 0xbe,
-                _0x22a117: 0xfd
-            }, a0_0x2a073f = {
-                _0x5de21a: 0xa8,
-                _0x508db5: 0x156,
-                _0x202cb9: 0xe8,
-                _0x570727: 0x16b,
-                _0x1a5107: 0x158,
-                _0x4a18e1: 0x130,
-                _0x5969a9: 0x122,
-                _0x41d4eb: 0x131,
-                _0x448bdd: 0xe5,
-                _0x513490: 0x11e,
-                _0x845beb: 0xa3,
-                _0x412950: 0xe5,
-                _0x28dcce: 0x122,
-                _0x304d57: 0xc6,
-                _0x3b96b1: 0xf1,
-                _0x321131: 0xf1,
-                _0x3102c5: 0x166,
-                _0x2b0997: 0xb6,
-                _0x4164b0: 0xc7,
-                _0x454a41: 0xa8,
-                _0x2764da: 0xc7,
-                _0x481c74: 0x163,
-                _0x420cb6: 0xc0
-            }, a0_0x5a4f05 = { _0x18b6ab: 0x158 }, a0_0x2dffaf = {
-                _0x38336d: 0x158,
-                _0x2d81ee: 0x129,
-                _0x54cfc8: 0xe7,
-                _0x1a3665: 0x151,
-                _0x207f22: 0x157,
-                _0x2578d7: 0xf8,
-                _0x39327a: 0xf1,
-                _0xd32366: 0x13a,
-                _0x3d7b2f: 0xc2,
-                _0x214678: 0xee
-            }, a0_0xa343a3 = {
-                _0x3cd546: 0xe4,
-                _0x427e03: 0x152,
-                _0x3651d7: 0x124,
-                _0x7ac2b5: 0xcd,
-                _0x357746: 0xc0,
-                _0x5762de: 0xec,
-                _0x3ba37b: 0xb3,
-                _0x3268b5: 0xfe,
-                _0x38620c: 0x116,
-                _0x308055: 0x109,
-                _0x26acd9: 0xfe,
-                _0x479aff: 0x152,
-                _0x54414b: 0x109
-            }, a0_0x10aff9 = { _0x461d1b: 0xe4 }, a0_0x1f9a0b = { _0x4c1b86: 0xf0 }, _0x90d01b = _0x2c7c75, {
-                getBuyerBrand: _0x21fe61,
-                getItems: _0x3652dc,
-                getSelectors: _0x5f3b7d,
-                setBrand: _0x2086c3,
-                getBrandMode: _0x14704b,
-                isBrandChosen: _0xa3fbf2,
-                evaluateItems: _0x4759a7,
-                buildPayload: _0x26d84a,
-                runAutomation: _0xb9a61e,
-                normalize: _0x595b62
-            } = _0x581e32, _0x15ec70 = {
-                'sticker': '<path\x20d=\x22M15.5\x203H5a2\x202\x200\x200\x200-2\x202v14a2\x202\x200\x200\x200\x202\x202h14a2\x202\x200\x200\x200\x202-2V8.5L15.5\x203Z\x22/>' + '<path\x20d=\x22M15\x203v6h6\x22/>' + _0x90d01b(a0_0x4c79b9._0x77fcf3) + _0x90d01b(0xb4) + _0x90d01b(a0_0x4c79b9._0x2c4251),
-                'label': _0x90d01b(0x114) + _0x90d01b(0xaa),
-                'check': _0x90d01b(0x10e),
-                'x': _0x90d01b(a0_0x4c79b9._0x176fe6),
-                'chevronLeft': _0x90d01b(0x127),
-                'search': _0x90d01b(0x135) + _0x90d01b(0xdb),
-                'dots': _0x90d01b(a0_0x4c79b9._0x1050c7) + _0x90d01b(0x132) + _0x90d01b(a0_0x4c79b9._0x164e2f),
-                'bang': _0x90d01b(0xa1) + '<path\x20d=\x22M12\x2017h.01\x22/>'
-            };
-        function _0x190c7b(_0x13d0f0, _0x43dec8 = 0x10) {
-            const _0xfc7b4b = _0x90d01b, _0x4e3ce7 = document['createElement'](_0xfc7b4b(a0_0x94a125._0x40f95a));
-            return _0x4e3ce7[_0xfc7b4b(0xe7)] = 'ico', _0x4e3ce7[_0xfc7b4b(0x119)] = _0xfc7b4b(a0_0x94a125._0x4b4672) + _0x43dec8 + _0xfc7b4b(a0_0x94a125._0x22517c) + _0x43dec8 + '\x22\x20viewBox=\x220\x200\x2024\x2024\x22\x20fill=\x22none\x22\x20stroke=\x22currentColor\x22' + _0xfc7b4b(0x15c) + ((_0x15ec70[_0x13d0f0] || '') + _0xfc7b4b(0x15b)), _0x4e3ce7;
-        }
-        function _0x40b6c2(_0x34fb9b, _0x19e51e, _0x4f9906) {
-            const _0x4edb88 = _0x90d01b, _0x30c290 = document['createElement'](_0x34fb9b);
-            return _0x19e51e && (_0x30c290[_0x4edb88(0xe7)] = _0x19e51e), _0x4f9906 != null && (_0x30c290[_0x4edb88(a0_0x19e897._0x3673c6)] = _0x4f9906), _0x30c290;
-        }
-        const _0x409d00 = _0x1f0708[_0x90d01b(0x148)];
-        if (!document[_0x90d01b(a0_0x4c79b9._0x33f442)](_0x90d01b(0xf5))) {
-            const _0x5c6458 = document['createElement'](_0x90d01b(0x163));
-            _0x5c6458['id'] = 'bk-icloud-launch-style', _0x5c6458[_0x90d01b(0x13a)] = _0x1f0708[_0x90d01b(0xb0)], document[_0x90d01b(a0_0x4c79b9._0x5e9352)][_0x90d01b(a0_0x4c79b9._0x73bd4f)](_0x5c6458);
-        }
-        const _0x6ff964 = document[_0x90d01b(a0_0x4c79b9._0x2b9645)](_0x90d01b(a0_0x4c79b9._0x33d558));
-        if (!_0x6ff964) {
-            console[_0x90d01b(a0_0x4c79b9._0x4e5109)](_0x90d01b(a0_0x4c79b9._0x4a4607));
-            return;
-        }
-        const _0x176737 = document[_0x90d01b(0xb2)]('li');
-        _0x176737[_0x90d01b(a0_0x4c79b9._0x1a77ab)]['float'] = _0x90d01b(a0_0x4c79b9._0x4d7d2b), _0x176737['style'][_0x90d01b(a0_0x4c79b9._0x45eb70)] = _0x90d01b(a0_0x4c79b9._0x4e73f4);
-        const _0x16d98b = document['createElement']('button');
-        _0x16d98b['id'] = _0x90d01b(a0_0x4c79b9._0x2af904), _0x16d98b[_0x90d01b(0xe7)] = _0x90d01b(0x137), _0x16d98b[_0x90d01b(a0_0x4c79b9._0x496211)] = '📋\x20Material\x20Assistant', _0x176737['appendChild'](_0x16d98b), _0x6ff964[_0x90d01b(0xf1)](_0x176737);
-        const _0x997e00 = document[_0x90d01b(a0_0x4c79b9._0x485bbd)]('div');
-        _0x997e00['id'] = _0x90d01b(a0_0x4c79b9._0x329e7a), Object[_0x90d01b(a0_0x4c79b9._0x49cd0e)](_0x997e00[_0x90d01b(0x163)], {
-            'position': 'fixed',
-            'inset': '0',
-            'zIndex': 0xf423f,
-            'pointerEvents': _0x90d01b(a0_0x4c79b9._0x320154)
-        }), document[_0x90d01b(a0_0x4c79b9._0x1384f5)]['appendChild'](_0x997e00);
-        const _0x220d03 = _0x997e00[_0x90d01b(a0_0x4c79b9._0x2d8779)]({ 'mode': _0x90d01b(a0_0x4c79b9._0x48220c) });
-        _0x220d03[_0x90d01b(0x119)] = _0x90d01b(0xd4) + _0x409d00 + '</style>' + _0x90d01b(0x118) + _0x90d01b(0x11b) + _0x90d01b(0xf3) + _0x90d01b(0xe6) + _0x90d01b(a0_0x4c79b9._0x3bbc56) + _0x90d01b(0xce);
-        const _0x3e37f0 = _0x220d03[_0x90d01b(a0_0x4c79b9._0x2b9645)](_0x90d01b(0x13b)), _0x425dad = _0x220d03[_0x90d01b(0xac)](_0x90d01b(a0_0x4c79b9._0x1b9115)), _0x227d9a = _0x220d03[_0x90d01b(0xac)](_0x90d01b(0x104));
-        let _0xc661f8 = ![], _0x11d099 = null, _0xc01e08 = null;
-        function _0x15fa28() {
-            const _0x141591 = _0x90d01b;
-            _0xc661f8 = ![], _0x3e37f0[_0x141591(a0_0x4371a6._0x1f05c2)][_0x141591(a0_0x4371a6._0x1c2ec0)]('open');
-        }
-        function _0x2adbd8() {
-            const _0xedeba5 = _0x90d01b;
-            _0x15fa28(), _0x11d099 && _0x11d099[_0xedeba5(0xec)] && _0x11d099[_0xedeba5(0xec)]({ 'preventScroll': !![] });
-        }
-        _0x3e37f0['addEventListener'](_0x90d01b(0xf2), _0x71d1de => {
-            const _0x5594c8 = _0x90d01b;
-            _0x71d1de[_0x5594c8(a0_0x1f9a0b._0x4c1b86)] === _0x3e37f0 && _0x2adbd8();
-        }), document[_0x90d01b(0xe0)]('keydown', _0x4a1640 => {
-            const _0x426400 = _0x90d01b;
-            _0x4a1640['key'] === _0x426400(a0_0x10aff9._0x461d1b) && _0xc661f8 && _0x2adbd8();
-        }), _0x220d03[_0x90d01b(0xe0)](_0x90d01b(0xaf), _0x27873d => {
-            const _0x8fdd3b = _0x90d01b;
-            _0x27873d[_0x8fdd3b(0x103)]();
-            if (_0x27873d['key'] === _0x8fdd3b(a0_0xa343a3._0x3cd546)) {
-                _0x2adbd8();
-                return;
-            }
-            if (_0x27873d[_0x8fdd3b(a0_0xa343a3._0x427e03)] === _0x8fdd3b(a0_0xa343a3._0x3651d7)) {
-                const _0x36e753 = [..._0x425dad[_0x8fdd3b(0xb3)](_0x8fdd3b(0x16a))][_0x8fdd3b(a0_0xa343a3._0x7ac2b5)](_0x227043 => !_0x227043['hidden'] && _0x227043['offsetParent'] !== null);
-                if (!_0x36e753['length'])
-                    return;
-                const _0x1f7191 = _0x220d03[_0x8fdd3b(a0_0xa343a3._0x357746)];
-                if (_0x27873d[_0x8fdd3b(0x12e)] && (_0x1f7191 === _0x36e753[0x0] || _0x1f7191 === _0x425dad))
-                    _0x27873d[_0x8fdd3b(0x123)](), _0x36e753[_0x36e753[_0x8fdd3b(0xfe)] - 0x1][_0x8fdd3b(a0_0xa343a3._0x5762de)]();
-                else
-                    !_0x27873d['shiftKey'] && _0x1f7191 === _0x36e753[_0x36e753[_0x8fdd3b(0xfe)] - 0x1] && (_0x27873d[_0x8fdd3b(0x123)](), _0x36e753[0x0]['focus']());
-                return;
-            }
-            if (_0x27873d[_0x8fdd3b(0x152)] === 'ArrowDown' || _0x27873d[_0x8fdd3b(0x152)] === _0x8fdd3b(0x12c)) {
-                const _0x508f5d = [..._0x425dad[_0x8fdd3b(a0_0xa343a3._0x3ba37b)]('.row:not([hidden]):not(:disabled),\x20.tile')];
-                if (!_0x508f5d[_0x8fdd3b(a0_0xa343a3._0x3268b5)])
-                    return;
-                const _0x5be80f = _0x220d03['activeElement'], _0x13a261 = _0x508f5d[_0x8fdd3b(0xed)](_0x5be80f), _0x37025f = _0x5be80f && _0x5be80f[_0x8fdd3b(0x115)] === _0x8fdd3b(a0_0xa343a3._0x38620c);
-                if (_0x13a261 === -0x1 && !_0x37025f)
-                    return;
-                _0x27873d[_0x8fdd3b(0x123)]();
-                const _0x17d145 = _0x27873d['key'] === _0x8fdd3b(a0_0xa343a3._0x308055) ? _0x508f5d[(_0x13a261 + 0x1) % _0x508f5d[_0x8fdd3b(a0_0xa343a3._0x26acd9)]] : _0x508f5d[(_0x13a261 - 0x1 + _0x508f5d[_0x8fdd3b(a0_0xa343a3._0x3268b5)]) % _0x508f5d[_0x8fdd3b(a0_0xa343a3._0x26acd9)]];
-                if (_0x37025f && _0x27873d[_0x8fdd3b(a0_0xa343a3._0x479aff)] === _0x8fdd3b(a0_0xa343a3._0x54414b))
-                    _0x508f5d[0x0][_0x8fdd3b(0xec)]();
-                else
-                    !_0x37025f && _0x17d145[_0x8fdd3b(a0_0xa343a3._0x5762de)]();
-            }
-        }), [
-            _0x90d01b(a0_0x4c79b9._0x20e010),
-            _0x90d01b(a0_0x4c79b9._0x2fa340)
-        ][_0x90d01b(a0_0x4c79b9._0x281111)](_0x351636 => {
-            const _0x2f0d41 = _0x90d01b;
-            _0x220d03[_0x2f0d41(0xe0)](_0x351636, _0x2d6563 => _0x2d6563['stopPropagation']());
+    function _0x40b6c2(_0x34fb9b, _0x19e51e, _0x4f9906) {
+      const _0x30c290 = document.createElement(_0x34fb9b);
+      if (_0x19e51e) {
+        _0x30c290.className = _0x19e51e;
+      }
+      if (_0x4f9906 != null) {
+        _0x30c290.textContent = _0x4f9906;
+      }
+      return _0x30c290;
+    }
+    const _0x409d00 = _0x1f0708.THEME_CSS;
+    if (!document.getElementById("bk-icloud-launch-style")) {
+      const _0x5c6458 = document.createElement("style");
+      _0x5c6458.id = "bk-icloud-launch-style";
+      _0x5c6458.textContent = _0x1f0708.LAUNCHER_CSS;
+      document.head.appendChild(_0x5c6458);
+    }
+    const _0x6ff964 = document.querySelector("#AsstCtrlMainDiv_input_item > div.panel-heading > ul");
+    if (!_0x6ff964) {
+      console.error("Header UL not found.");
+      return;
+    }
+    const _0x176737 = document.createElement("li");
+    _0x176737.style.float = "right";
+    _0x176737.style.marginLeft = "8px";
+    const _0x16d98b = document.createElement("button");
+    _0x16d98b.id = "bk-material-btn";
+    _0x16d98b.className = "bk-ic-launch";
+    _0x16d98b.textContent = "📋 Material Assistant";
+    _0x176737.appendChild(_0x16d98b);
+    _0x6ff964.appendChild(_0x176737);
+    const _0x997e00 = document.createElement("div");
+    _0x997e00.id = "bk-material-overlay";
+    Object.assign(_0x997e00.style, {
+      position: "fixed",
+      inset: "0",
+      zIndex: 999999,
+      pointerEvents: "none"
+    });
+    document.body.appendChild(_0x997e00);
+    const _0x220d03 = _0x997e00.attachShadow({
+      mode: "open"
+    });
+    _0x220d03.innerHTML = "<style>" + _0x409d00 + "</style><div class=\"backdrop\"><div class=\"box\"\n                role=\"dialog\"\n                aria-modal=\"true\"\n                aria-labelledby=\"bk-title\"\n                tabindex=\"-1\"><div class=\"view\"></div></div></div><div\n            class=\"toast-wrap\"\n            aria-live=\"polite\">\n        </div>";
+    const _0x3e37f0 = _0x220d03.querySelector(".backdrop");
+    const _0x425dad = _0x220d03.querySelector(".box");
+    const _0x227d9a = _0x220d03.querySelector(".toast-wrap");
+    let _0xc661f8 = false;
+    let _0x11d099 = null;
+    let _0xc01e08 = null;
+    function _0x15fa28() {
+      _0xc661f8 = false;
+      _0x3e37f0.classList.remove("open");
+    }
+    function _0x2adbd8() {
+      _0x15fa28();
+      if (_0x11d099 && _0x11d099.focus) {
+        _0x11d099.focus({
+          preventScroll: true
         });
-        function _0x2def89(_0x23ddf7, _0x9d924a = _0x90d01b(0x126)) {
-            const _0x287b49 = _0x90d01b, _0x1bcdbb = _0x40b6c2(_0x287b49(a0_0x16b467._0x160f52), _0x287b49(a0_0x16b467._0x1d284f)), _0x5569a7 = _0x40b6c2('span', 'ti'), _0x2c3233 = _0x40b6c2('span', '');
-            _0x1bcdbb[_0x287b49(a0_0x16b467._0x1b6df4)](_0x5569a7), _0x1bcdbb[_0x287b49(0xf1)](_0x2c3233), _0x227d9a[_0x287b49(a0_0x16b467._0x333719)](_0x1bcdbb);
-            let _0x1c935e = null;
-            function _0x54582a() {
-                const _0x37a415 = _0x287b49;
-                _0x1bcdbb[_0x37a415(0x158)][_0x37a415(0xd5)]('in'), setTimeout(() => _0x1bcdbb['remove'](), 0x1c2);
-            }
-            function _0x499714(_0x114b6c, _0x8698e3) {
-                const _0x45161e = _0x287b49, _0x1ba48d = _0x1bcdbb[_0x45161e(a0_0x2dffaf._0x38336d)][_0x45161e(a0_0x2dffaf._0x2d81ee)]('in');
-                _0x1bcdbb[_0x45161e(a0_0x2dffaf._0x54cfc8)] = _0x45161e(a0_0x2dffaf._0x1a3665) + _0x8698e3 + (_0x1ba48d ? _0x45161e(a0_0x2dffaf._0x207f22) : ''), _0x5569a7[_0x45161e(0x13a)] = '', _0x8698e3 === _0x45161e(0xc2) ? _0x5569a7[_0x45161e(0xf1)](_0x40b6c2(_0x45161e(0xef), _0x45161e(a0_0x2dffaf._0x2578d7))) : _0x5569a7[_0x45161e(a0_0x2dffaf._0x39327a)](_0x190c7b(_0x8698e3 === _0x45161e(0xee) ? _0x45161e(0xd3) : _0x45161e(0xe3), 0xd)), _0x2c3233[_0x45161e(a0_0x2dffaf._0xd32366)] = _0x114b6c, clearTimeout(_0x1c935e), _0x8698e3 !== _0x45161e(a0_0x2dffaf._0x3d7b2f) && (_0x1c935e = setTimeout(_0x54582a, _0x8698e3 === _0x45161e(a0_0x2dffaf._0x214678) ? 0x12c0 : 0xc80));
-            }
-            return _0x499714(_0x23ddf7, _0x9d924a), requestAnimationFrame(() => {
-                requestAnimationFrame(() => {
-                    const _0x5dab4c = a0_0x31ab;
-                    _0x1bcdbb['classList'][_0x5dab4c(0x16b)]('in');
-                });
-            }), { 'update': _0x499714 };
+      }
+    }
+    _0x3e37f0.addEventListener("click", _0x71d1de => {
+      if (_0x71d1de.target === _0x3e37f0) {
+        _0x2adbd8();
+      }
+    });
+    document.addEventListener("keydown", _0x4a1640 => {
+      if (_0x4a1640.key === "Escape" && _0xc661f8) {
+        _0x2adbd8();
+      }
+    });
+    _0x220d03.addEventListener("keydown", _0x27873d => {
+      _0x27873d.stopPropagation();
+      if (_0x27873d.key === "Escape") {
+        _0x2adbd8();
+        return;
+      }
+      if (_0x27873d.key === "Tab") {
+        const _0x36e753 = [..._0x425dad.querySelectorAll("button:not(:disabled), input, select")].filter(_0x227043 => !_0x227043.hidden && _0x227043.offsetParent !== null);
+        if (!_0x36e753.length) {
+          return;
         }
-        function _0x31b94d(_0x541b00, _0x245e57, _0x5b184d = {}) {
-            const a0_0x2e58c5 = { _0x510284: 0x163 }, _0x5a6dd5 = _0x90d01b, {
-                    subtitle: _0x17f900,
-                    mode: mode = _0x5a6dd5(0x110),
-                    onBack: _0x436392,
-                    backLabel: _0x5442da
-                } = _0x5b184d, _0x4a13ec = _0xc661f8, _0x5013d3 = _0x425dad[_0x5a6dd5(0xac)]('.view'), _0x533791 = _0x425dad[_0x5a6dd5(a0_0x2a073f._0x5de21a)], _0xcab6a8 = _0x40b6c2(_0x5a6dd5(0xe5), _0x5a6dd5(a0_0x2a073f._0x508db5));
-            mode !== _0x5a6dd5(0x133) && _0xcab6a8['classList']['add'](_0x5a6dd5(a0_0x2a073f._0x202cb9));
-            _0x4a13ec && mode === 'push' && _0xcab6a8[_0x5a6dd5(0x158)][_0x5a6dd5(a0_0x2a073f._0x570727)](_0x5a6dd5(0xd7));
-            _0x4a13ec && mode === 'pop' && _0xcab6a8[_0x5a6dd5(a0_0x2a073f._0x1a5107)][_0x5a6dd5(a0_0x2a073f._0x570727)]('enter-pop');
-            const _0x7776f = _0x40b6c2(_0x5a6dd5(0xe5), _0x5a6dd5(a0_0x2a073f._0x4a18e1)), _0x33e7b3 = _0x40b6c2(_0x5a6dd5(0xe5), 'l');
-            if (_0x436392) {
-                const _0x432adf = _0x40b6c2(_0x5a6dd5(a0_0x2a073f._0x5969a9), _0x5a6dd5(0x155));
-                _0x432adf[_0x5a6dd5(0xf1)](_0x190c7b('chevronLeft', 0x14)), _0x432adf[_0x5a6dd5(0xf1)](document['createTextNode'](_0x5442da || _0x5a6dd5(0x14d))), _0x432adf[_0x5a6dd5(a0_0x2a073f._0x41d4eb)] = _0x436392, _0x33e7b3[_0x5a6dd5(0xf1)](_0x432adf);
+        const _0x1f7191 = _0x220d03.activeElement;
+        if (_0x27873d.shiftKey && (_0x1f7191 === _0x36e753[0] || _0x1f7191 === _0x425dad)) {
+          _0x27873d.preventDefault();
+          _0x36e753[_0x36e753.length - 1].focus();
+        } else if (!_0x27873d.shiftKey && _0x1f7191 === _0x36e753[_0x36e753.length - 1]) {
+          _0x27873d.preventDefault();
+          _0x36e753[0].focus();
+        }
+        return;
+      }
+      if (_0x27873d.key === "ArrowDown" || _0x27873d.key === "ArrowUp") {
+        const _0x508f5d = [..._0x425dad.querySelectorAll(".row:not([hidden]):not(:disabled), .tile")];
+        if (!_0x508f5d.length) {
+          return;
+        }
+        const _0x5be80f = _0x220d03.activeElement;
+        const _0x13a261 = _0x508f5d.indexOf(_0x5be80f);
+        const _0x37025f = _0x5be80f && _0x5be80f.tagName === "INPUT";
+        if (_0x13a261 === -1 && !_0x37025f) {
+          return;
+        }
+        _0x27873d.preventDefault();
+        const _0x17d145 = _0x27873d.key === "ArrowDown" ? _0x508f5d[(_0x13a261 + 1) % _0x508f5d.length] : _0x508f5d[(_0x13a261 - 1 + _0x508f5d.length) % _0x508f5d.length];
+        if (_0x37025f && _0x27873d.key === "ArrowDown") {
+          _0x508f5d[0].focus();
+        } else if (!_0x37025f) {
+          _0x17d145.focus();
+        }
+      }
+    });
+    ["keyup", "keypress"].forEach(_0x351636 => {
+      _0x220d03.addEventListener(_0x351636, _0x2d6563 => _0x2d6563.stopPropagation());
+    });
+    function _0x2def89(_0x23ddf7, _0x9d924a = "success") {
+      const _0x1bcdbb = _0x40b6c2("div", "toast");
+      const _0x5569a7 = _0x40b6c2("span", "ti");
+      const _0x2c3233 = _0x40b6c2("span", "");
+      _0x1bcdbb.appendChild(_0x5569a7);
+      _0x1bcdbb.appendChild(_0x2c3233);
+      _0x227d9a.appendChild(_0x1bcdbb);
+      let _0x1c935e = null;
+      function _0x54582a() {
+        _0x1bcdbb.classList.remove("in");
+        setTimeout(() => _0x1bcdbb.remove(), 450);
+      }
+      function _0x499714(_0x114b6c, _0x8698e3) {
+        const _0x1ba48d = _0x1bcdbb.classList.contains("in");
+        _0x1bcdbb.className = "toast " + _0x8698e3 + (_0x1ba48d ? " in" : "");
+        _0x5569a7.textContent = "";
+        if (_0x8698e3 === "loading") {
+          _0x5569a7.appendChild(_0x40b6c2("span", "spin"));
+        } else {
+          _0x5569a7.appendChild(_0x190c7b(_0x8698e3 === "error" ? "bang" : "check", 13));
+        }
+        _0x2c3233.textContent = _0x114b6c;
+        clearTimeout(_0x1c935e);
+        if (_0x8698e3 !== "loading") {
+          _0x1c935e = setTimeout(_0x54582a, _0x8698e3 === "error" ? 4800 : 3200);
+        }
+      }
+      _0x499714(_0x23ddf7, _0x9d924a);
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          _0x1bcdbb.classList.add("in");
+        });
+      });
+      return {
+        update: _0x499714
+      };
+    }
+    function _0x31b94d(_0x541b00, _0x245e57, _0x5b184d = {}) {
+      const {
+        subtitle: _0x17f900,
+        mode = "open",
+        onBack: _0x436392,
+        backLabel: _0x5442da
+      } = _0x5b184d;
+      const _0x4a13ec = _0xc661f8;
+      const _0x5013d3 = _0x425dad.querySelector(".view");
+      const _0x533791 = _0x425dad.scrollTop;
+      const _0xcab6a8 = _0x40b6c2("div", "view");
+      if (mode !== "none") {
+        _0xcab6a8.classList.add("stagger");
+      }
+      if (_0x4a13ec && mode === "push") {
+        _0xcab6a8.classList.add("enter-push");
+      }
+      if (_0x4a13ec && mode === "pop") {
+        _0xcab6a8.classList.add("enter-pop");
+      }
+      const _0x7776f = _0x40b6c2("div", "head");
+      const _0x33e7b3 = _0x40b6c2("div", "l");
+      if (_0x436392) {
+        const _0x432adf = _0x40b6c2("button", "navbtn");
+        _0x432adf.appendChild(_0x190c7b("chevronLeft", 20));
+        _0x432adf.appendChild(document.createTextNode(_0x5442da || "Back"));
+        _0x432adf.onclick = _0x436392;
+        _0x33e7b3.appendChild(_0x432adf);
+      }
+      const _0x411f12 = _0x40b6c2("div", "mid");
+      const _0x5e1468 = _0x40b6c2("div", "title", _0x541b00);
+      _0x5e1468.id = "bk-title";
+      _0x411f12.appendChild(_0x5e1468);
+      if (_0x17f900) {
+        _0x411f12.appendChild(_0x40b6c2("div", "sub", _0x17f900));
+      }
+      const _0x5b2804 = _0x40b6c2("div", "r");
+      const _0x1f4d5f = _0x40b6c2("button", "x");
+      _0x1f4d5f.setAttribute("aria-label", "Close");
+      _0x1f4d5f.appendChild(_0x190c7b("x", 14));
+      _0x1f4d5f.onclick = _0x2adbd8;
+      _0x5b2804.appendChild(_0x1f4d5f);
+      _0x7776f.appendChild(_0x33e7b3);
+      _0x7776f.appendChild(_0x411f12);
+      _0x7776f.appendChild(_0x5b2804);
+      _0xcab6a8.appendChild(_0x7776f);
+      _0xcab6a8.appendChild(_0x245e57);
+      if (_0x4a13ec) {
+        const _0x1aec32 = _0x425dad.offsetHeight;
+        _0x425dad.style.height = _0x1aec32 + "px";
+        _0x5013d3.replaceWith(_0xcab6a8);
+        _0x425dad.style.height = "auto";
+        const _0x30b30b = _0x425dad.offsetHeight;
+        _0x425dad.style.height = _0x1aec32 + "px";
+        _0x425dad.offsetHeight;
+        _0x425dad.style.height = _0x30b30b + "px";
+        clearTimeout(_0xc01e08);
+        _0xc01e08 = setTimeout(() => {
+          _0x425dad.style.height = "";
+        }, 420);
+        if (mode === "none") {
+          _0x425dad.scrollTop = _0x533791;
+        }
+      } else {
+        _0x5013d3.replaceWith(_0xcab6a8);
+        clearTimeout(_0xc01e08);
+        _0x425dad.style.height = "";
+        _0x425dad.scrollTop = 0;
+        _0xc661f8 = true;
+        _0x11d099 = document.activeElement;
+        requestAnimationFrame(() => {
+          _0x3e37f0.classList.add("open");
+          _0x425dad.focus({
+            preventScroll: true
+          });
+        });
+      }
+    }
+    function _0x52e467() {
+      const _0x4ae060 = _0x21fe61();
+      if (!_0x4ae060) {
+        return "BOM material assistant";
+      }
+      if (_0x14704b() === "user") {
+        if (_0xa3fbf2()) {
+          return "Brand: " + _0x4ae060;
+        } else {
+          return "Select a brand to begin";
+        }
+      }
+      return "Buyer: " + _0x4ae060;
+    }
+    function _0x48a6fb() {
+      const _0x409ba7 = _0x40b6c2("div", "stagger");
+      const _0x88c91e = _0x40b6c2("div", "welcome st");
+      _0x88c91e.style.setProperty("--i", "0");
+      _0x88c91e.appendChild(_0x40b6c2("div", "welcome-title", "Choose material category"));
+      _0x88c91e.appendChild(_0x40b6c2("div", "welcome-sub", _0x52e467()));
+      _0x409ba7.appendChild(_0x88c91e);
+      const _0xce3e3c = _0x40b6c2("div", "tiles");
+      const _0x51313b = _0x40b6c2("button", "tile st");
+      _0x51313b.style.setProperty("--i", "1");
+      const _0x2c1d10 = _0x40b6c2("div", "appicon sticker");
+      _0x2c1d10.appendChild(_0x190c7b("sticker", 32));
+      _0x51313b.appendChild(_0x2c1d10);
+      _0x51313b.appendChild(_0x40b6c2("div", "tile-name", "Sticker"));
+      _0x51313b.appendChild(_0x40b6c2("div", "tile-meta", "Sticker materials"));
+      _0x51313b.onclick = () => {
+        _0xf25a78("Sticker", "STICKER");
+      };
+      const _0x2b8144 = _0x40b6c2("button", "tile st");
+      _0x2b8144.style.setProperty("--i", "2");
+      const _0x1e3a93 = _0x40b6c2("div", "appicon label");
+      _0x1e3a93.appendChild(_0x190c7b("label", 32));
+      _0x2b8144.appendChild(_0x1e3a93);
+      _0x2b8144.appendChild(_0x40b6c2("div", "tile-name", "Labels"));
+      _0x2b8144.appendChild(_0x40b6c2("div", "tile-meta", "Label materials"));
+      _0x2b8144.onclick = () => {
+        _0xf25a78("Labels", "LABEL");
+      };
+      _0xce3e3c.appendChild(_0x51313b);
+      _0xce3e3c.appendChild(_0x2b8144);
+      _0x409ba7.appendChild(_0xce3e3c);
+      _0x409ba7.appendChild(_0x40b6c2("div", "hint st", "Select a category to check your BOM"));
+      _0x31b94d("Material Assistant", _0x409ba7, {
+        subtitle: "BOM Material Manager"
+      });
+    }
+    function _0x1d4a4c(_0x2b70ff, _0x52b525, _0x46706d, _0x1ce2b2 = "Select color") {
+      const _0xfe0dd0 = _0x40b6c2("button", "row " + _0x52b525 + " st");
+      _0xfe0dd0.style.setProperty("--i", _0x46706d);
+      const _0x134f4b = _0x40b6c2("span", "dot");
+      if (_0x52b525 === "ok") {
+        _0x134f4b.appendChild(_0x190c7b("check", 14));
+      } else if (_0x52b525 === "missing") {
+        _0x134f4b.appendChild(_0x190c7b("x", 14));
+      } else {
+        _0x134f4b.appendChild(_0x190c7b("bang", 14));
+      }
+      const _0x5f0770 = _0x40b6c2("span", "name", _0x2b70ff.item_name || _0x2b70ff.type || "Material");
+      const _0x39245c = _0x52b525 === "ok" ? "Added" : _0x52b525 === "missing" ? "Missing" : _0x1ce2b2;
+      const _0x37b3e4 = _0x40b6c2("span", "tag", _0x39245c);
+      _0xfe0dd0.appendChild(_0x134f4b);
+      _0xfe0dd0.appendChild(_0x5f0770);
+      _0xfe0dd0.appendChild(_0x37b3e4);
+      return _0xfe0dd0;
+    }
+    function _0xf25a78(_0x5e3849, _0xb3196f) {
+      let _0x2a1c6f = {};
+      function _0x5c02c4() {
+        const _0x2fa835 = _0x40b6c2("div", "stagger");
+        let _0xe59ceb = _0x5f3b7d(_0x2a1c6f, _0xb3196f);
+        const _0x241e5a = _0xe59ceb.some(_0xeadb87 => _0xeadb87.key === "brand" && !_0xeadb87.value);
+        if (_0x241e5a) {
+          _0xe59ceb = _0xe59ceb.filter(_0x2169e2 => _0x2169e2.key === "brand");
+        }
+        const _0x2e5077 = _0x241e5a ? [] : _0x3652dc(_0xb3196f);
+        const _0x4a36af = _0xe59ceb.find(_0x509f1f => !_0x509f1f.value);
+        const _0x22c1c3 = _0x4a36af ? _0x4a36af.label.toLowerCase() : "color";
+        _0xe59ceb.forEach((_0x1f48cc, _0xad3aa) => {
+          const _0x2e6e38 = _0x40b6c2("div", "field st");
+          _0x2e6e38.style.setProperty("--i", String(_0xad3aa));
+          _0x2e6e38.appendChild(_0x40b6c2("div", "field-label", _0x1f48cc.label.toUpperCase()));
+          const _0x405819 = _0x40b6c2("div", "chips");
+          _0x1f48cc.options.forEach((_0x2b3473, _0x43e19b) => {
+            const _0x3d4f96 = _0x40b6c2("button", "chip");
+            _0x3d4f96.style.setProperty("--i", _0x43e19b);
+            _0x3d4f96.setAttribute("aria-checked", _0x1f48cc.value === _0x2b3473 ? "true" : "false");
+            if (_0x1f48cc.key === "color") {
+              _0x3d4f96.appendChild(_0x40b6c2("span", "sw"));
+            } else {
+              _0x3d4f96.style.padding = "0 13px";
             }
-            const _0x411f12 = _0x40b6c2(_0x5a6dd5(a0_0x2a073f._0x448bdd), _0x5a6dd5(a0_0x2a073f._0x513490)), _0x5e1468 = _0x40b6c2(_0x5a6dd5(0xe5), _0x5a6dd5(0x12a), _0x541b00);
-            _0x5e1468['id'] = 'bk-title', _0x411f12[_0x5a6dd5(0xf1)](_0x5e1468);
-            _0x17f900 && _0x411f12['appendChild'](_0x40b6c2(_0x5a6dd5(0xe5), _0x5a6dd5(a0_0x2a073f._0x845beb), _0x17f900));
-            const _0x5b2804 = _0x40b6c2(_0x5a6dd5(a0_0x2a073f._0x412950), 'r'), _0x1f4d5f = _0x40b6c2(_0x5a6dd5(a0_0x2a073f._0x28dcce), 'x');
-            _0x1f4d5f[_0x5a6dd5(a0_0x2a073f._0x304d57)]('aria-label', 'Close'), _0x1f4d5f[_0x5a6dd5(0xf1)](_0x190c7b('x', 0xe)), _0x1f4d5f['onclick'] = _0x2adbd8, _0x5b2804[_0x5a6dd5(a0_0x2a073f._0x3b96b1)](_0x1f4d5f), _0x7776f[_0x5a6dd5(a0_0x2a073f._0x3b96b1)](_0x33e7b3), _0x7776f['appendChild'](_0x411f12), _0x7776f[_0x5a6dd5(0xf1)](_0x5b2804), _0xcab6a8[_0x5a6dd5(0xf1)](_0x7776f), _0xcab6a8[_0x5a6dd5(a0_0x2a073f._0x321131)](_0x245e57);
-            if (_0x4a13ec) {
-                const _0x1aec32 = _0x425dad[_0x5a6dd5(a0_0x2a073f._0x3102c5)];
-                _0x425dad['style'][_0x5a6dd5(a0_0x2a073f._0x2b0997)] = _0x1aec32 + 'px', _0x5013d3[_0x5a6dd5(a0_0x2a073f._0x4164b0)](_0xcab6a8), _0x425dad[_0x5a6dd5(0x163)]['height'] = _0x5a6dd5(0x108);
-                const _0x30b30b = _0x425dad['offsetHeight'];
-                _0x425dad[_0x5a6dd5(0x163)][_0x5a6dd5(a0_0x2a073f._0x2b0997)] = _0x1aec32 + 'px', void _0x425dad['offsetHeight'], _0x425dad[_0x5a6dd5(0x163)][_0x5a6dd5(0xb6)] = _0x30b30b + 'px', clearTimeout(_0xc01e08), _0xc01e08 = setTimeout(() => {
-                    const _0x380e34 = _0x5a6dd5;
-                    _0x425dad[_0x380e34(a0_0x2e58c5._0x510284)][_0x380e34(0xb6)] = '';
-                }, 0x1a4), mode === _0x5a6dd5(0x133) && (_0x425dad[_0x5a6dd5(a0_0x2a073f._0x454a41)] = _0x533791);
-            } else
-                _0x5013d3[_0x5a6dd5(a0_0x2a073f._0x2764da)](_0xcab6a8), clearTimeout(_0xc01e08), _0x425dad[_0x5a6dd5(a0_0x2a073f._0x481c74)][_0x5a6dd5(0xb6)] = '', _0x425dad[_0x5a6dd5(0xa8)] = 0x0, _0xc661f8 = !![], _0x11d099 = document[_0x5a6dd5(a0_0x2a073f._0x420cb6)], requestAnimationFrame(() => {
-                    const _0x1394f1 = _0x5a6dd5;
-                    _0x3e37f0[_0x1394f1(a0_0x5a4f05._0x18b6ab)][_0x1394f1(0x16b)]('open'), _0x425dad['focus']({ 'preventScroll': !![] });
-                });
-        }
-        function _0x52e467() {
-            const _0x101da1 = _0x90d01b, _0x4ae060 = _0x21fe61();
-            if (!_0x4ae060)
-                return _0x101da1(a0_0x263318._0x473cbd);
-            if (_0x14704b() === _0x101da1(a0_0x263318._0x3c60a5))
-                return _0xa3fbf2() ? _0x101da1(0xa0) + _0x4ae060 : _0x101da1(a0_0x263318._0x301cd6);
-            return _0x101da1(a0_0x263318._0x22a117) + _0x4ae060;
-        }
-        function _0x48a6fb() {
-            const a0_0x1d344a = { _0x3fb18a: 0x134 }, _0x37c703 = _0x90d01b, _0x409ba7 = _0x40b6c2('div', _0x37c703(a0_0x5902ae._0x327a20)), _0x88c91e = _0x40b6c2(_0x37c703(0xe5), _0x37c703(0x140));
-            _0x88c91e['style'][_0x37c703(0x16e)]('--i', '0'), _0x88c91e[_0x37c703(0xf1)](_0x40b6c2(_0x37c703(0xe5), _0x37c703(0xeb), _0x37c703(a0_0x5902ae._0x2ff6fe))), _0x88c91e[_0x37c703(0xf1)](_0x40b6c2(_0x37c703(a0_0x5902ae._0x1655ac), _0x37c703(a0_0x5902ae._0x52159d), _0x52e467())), _0x409ba7['appendChild'](_0x88c91e);
-            const _0xce3e3c = _0x40b6c2(_0x37c703(a0_0x5902ae._0x1655ac), 'tiles'), _0x51313b = _0x40b6c2(_0x37c703(0x122), _0x37c703(0x11c));
-            _0x51313b[_0x37c703(0x163)][_0x37c703(a0_0x5902ae._0x4b375e)]('--i', '1');
-            const _0x2c1d10 = _0x40b6c2('div', _0x37c703(0x15d));
-            _0x2c1d10[_0x37c703(a0_0x5902ae._0x4b33b9)](_0x190c7b(_0x37c703(a0_0x5902ae._0x426b7b), 0x20)), _0x51313b[_0x37c703(0xf1)](_0x2c1d10), _0x51313b['appendChild'](_0x40b6c2(_0x37c703(0xe5), _0x37c703(a0_0x5902ae._0x12ecb3), _0x37c703(a0_0x5902ae._0x89ed8c))), _0x51313b[_0x37c703(0xf1)](_0x40b6c2(_0x37c703(0xe5), _0x37c703(0xc3), _0x37c703(a0_0x5902ae._0x188dd0))), _0x51313b['onclick'] = () => {
-                const _0x2a93cd = _0x37c703;
-                _0xf25a78('Sticker', _0x2a93cd(a0_0x1ed2f5._0xdf7b73));
+            _0x3d4f96.appendChild(document.createTextNode(_0x2b3473));
+            _0x3d4f96.onclick = () => {
+              if (_0x1f48cc.key === "brand") {
+                _0x2086c3(_0x2b3473);
+                _0x2a1c6f = {};
+              } else {
+                _0x2a1c6f[_0x1f48cc.key] = _0x2b3473;
+              }
+              _0x5c02c4();
             };
-            const _0x2b8144 = _0x40b6c2(_0x37c703(a0_0x5902ae._0x2ce6c2), _0x37c703(0x11c));
-            _0x2b8144['style']['setProperty'](_0x37c703(0xfa), '2');
-            const _0x1e3a93 = _0x40b6c2(_0x37c703(a0_0x5902ae._0x1655ac), 'appicon\x20label');
-            _0x1e3a93[_0x37c703(0xf1)](_0x190c7b('label', 0x20)), _0x2b8144['appendChild'](_0x1e3a93), _0x2b8144['appendChild'](_0x40b6c2('div', _0x37c703(a0_0x5902ae._0x40e15b), 'Labels')), _0x2b8144[_0x37c703(a0_0x5902ae._0x4b33b9)](_0x40b6c2(_0x37c703(a0_0x5902ae._0x1655ac), 'tile-meta', _0x37c703(0x9f))), _0x2b8144[_0x37c703(0x131)] = () => {
-                const _0x14f84f = _0x37c703;
-                _0xf25a78(_0x14f84f(a0_0x1d344a._0x3fb18a), 'LABEL');
-            }, _0xce3e3c[_0x37c703(a0_0x5902ae._0x20b6be)](_0x51313b), _0xce3e3c[_0x37c703(a0_0x5902ae._0x4b33b9)](_0x2b8144), _0x409ba7[_0x37c703(a0_0x5902ae._0x4b33b9)](_0xce3e3c), _0x409ba7['appendChild'](_0x40b6c2('div', _0x37c703(a0_0x5902ae._0x41d8a2), _0x37c703(0xd1))), _0x31b94d(_0x37c703(a0_0x5902ae._0x1ed1db), _0x409ba7, { 'subtitle': _0x37c703(a0_0x5902ae._0x5b3eb0) });
+            _0x405819.appendChild(_0x3d4f96);
+          });
+          if (!_0x1f48cc.options.length) {
+            _0x2e6e38.appendChild(_0x40b6c2("div", "note", "No " + _0x1f48cc.label.toLowerCase() + " options configured for this buyer."));
+          } else {
+            _0x2e6e38.appendChild(_0x405819);
+          }
+          _0x2fa835.appendChild(_0x2e6e38);
+        });
+        const {
+          entries: _0x30ffc9,
+          missingItems: _0x371118,
+          hasPending: _0x4c393a
+        } = _0x4759a7(_0x2e5077, _0x2a1c6f);
+        const _0xea525a = _0x30ffc9.filter(_0xentry => _0xentry.state !== "excluded").length;
+        const _0x587d3d = _0x30ffc9.filter(_0x5b7370 => _0x5b7370.state === "pending").length;
+        const _0x34e9a7 = _0x30ffc9.filter(_0x4e7a44 => _0x4e7a44.state === "ok").length;
+        const _0x5b76e4 = _0x30ffc9.filter(_0x4d5682 => _0x4d5682.state === "missing").length;
+        const _0x3dd840 = _0x40b6c2("div", "summary st");
+        _0x3dd840.style.setProperty("--i", "1");
+        const _0x15b9ba = _0x40b6c2("div", "sum-top");
+        const _0x3703da = _0x40b6c2("span", "", "BOM status");
+        const _0x3f9b25 = _0x40b6c2("b", "", _0x34e9a7 + " / " + _0xea525a);
+        _0x15b9ba.appendChild(_0x3703da);
+        _0x15b9ba.appendChild(_0x3f9b25);
+        _0x3dd840.appendChild(_0x15b9ba);
+        const _0xdb8ca1 = _0x40b6c2("div", "bar");
+        const _0x5217ac = _0xea525a ? Math.round(_0x34e9a7 / _0xea525a * 100) : 0;
+        const _0x24aafe = _0x40b6c2("i");
+        _0x24aafe.style.width = _0x5217ac + "%";
+        _0xdb8ca1.appendChild(_0x24aafe);
+        _0x3dd840.appendChild(_0xdb8ca1);
+        _0x2fa835.appendChild(_0x3dd840);
+        if (_0x2e5077.length >= 5) {
+          const _0x13ddbd = _0x40b6c2("div", "search st");
+          _0x13ddbd.style.setProperty("--i", "2");
+          _0x13ddbd.appendChild(_0x190c7b("search", 16));
+          const _0x2b47c5 = document.createElement("input");
+          _0x2b47c5.type = "search";
+          _0x2b47c5.placeholder = "Search materials...";
+          _0x2b47c5.autocomplete = "off";
+          _0x13ddbd.appendChild(_0x2b47c5);
+          _0x2fa835.appendChild(_0x13ddbd);
+          _0x2b47c5.addEventListener("input", () => {
+            const _0x251eb0 = _0x595b62(_0x2b47c5.value);
+            _0x2fa835.querySelectorAll(".row").forEach(_0x9b9cb5 => {
+              const _0x28c29a = _0x595b62(_0x9b9cb5.querySelector(".name")?.textContent);
+              _0x9b9cb5.hidden = _0x251eb0 && !_0x28c29a.includes(_0x251eb0);
+            });
+          });
         }
-        function _0x1d4a4c(_0x2b70ff, _0x52b525, _0x46706d, _0x1ce2b2 = _0x90d01b(0x13c)) {
-            const _0x5574a2 = _0x90d01b, _0xfe0dd0 = _0x40b6c2(_0x5574a2(0x122), _0x5574a2(0x138) + _0x52b525 + '\x20st');
-            _0xfe0dd0[_0x5574a2(a0_0x211c4e._0x5f30a8)]['setProperty']('--i', _0x46706d);
-            const _0x134f4b = _0x40b6c2(_0x5574a2(0xef), _0x5574a2(a0_0x211c4e._0x541281));
-            if (_0x52b525 === 'ok')
-                _0x134f4b[_0x5574a2(0xf1)](_0x190c7b(_0x5574a2(a0_0x211c4e._0x23e2fb), 0xe));
-            else
-                _0x52b525 === _0x5574a2(0xfc) ? _0x134f4b[_0x5574a2(a0_0x211c4e._0x4c3bf3)](_0x190c7b('x', 0xe)) : _0x134f4b[_0x5574a2(0xf1)](_0x190c7b(_0x5574a2(0xd3), 0xe));
-            const _0x5f0770 = _0x40b6c2(_0x5574a2(0xef), _0x5574a2(0x112), _0x2b70ff[_0x5574a2(0x15e)] || _0x2b70ff[_0x5574a2(a0_0x211c4e._0x47f181)] || 'Material'), _0x39245c = _0x52b525 === 'ok' ? 'Added' : _0x52b525 === 'missing' ? _0x5574a2(0x13d) : _0x1ce2b2, _0x37b3e4 = _0x40b6c2(_0x5574a2(a0_0x211c4e._0x416fbd), _0x5574a2(a0_0x211c4e._0x23ec8a), _0x39245c);
-            return _0xfe0dd0[_0x5574a2(a0_0x211c4e._0x4d9a64)](_0x134f4b), _0xfe0dd0[_0x5574a2(0xf1)](_0x5f0770), _0xfe0dd0[_0x5574a2(0xf1)](_0x37b3e4), _0xfe0dd0;
-        }
-        function _0xf25a78(_0x5e3849, _0xb3196f) {
-            const a0_0x3881cf = {
-                    _0x5c0fe4: 0x162,
-                    _0xaf0a8: 0x128
-                }, a0_0x1d993f = {
-                    _0x1907f8: 0xe5,
-                    _0x46c983: 0x163,
-                    _0x5575bc: 0xfa,
-                    _0x212600: 0xf1,
-                    _0x4d827a: 0xdf,
-                    _0x40fe5a: 0xad,
-                    _0x165b50: 0x128,
-                    _0x6d6ef7: 0x106,
-                    _0x2e8ff1: 0xda,
-                    _0x9fbf5c: 0xdd,
-                    _0x49c7e3: 0xc5,
-                    _0x5b13d9: 0xb9
-                };
-            let _0x2a1c6f = {};
-            function _0x5c02c4() {
-                const a0_0x26d9df = {
-                        _0x3a457: 0x102,
-                        _0x53de3c: 0xef,
-                        _0x4210d7: 0x12f,
-                        _0x2e2951: 0xf6
-                    }, a0_0x1288a7 = {
-                        _0xd4b2b8: 0xa4,
-                        _0x551c5b: 0xde,
-                        _0x14beb2: 0xf1
-                    }, _0x3fdf55 = a0_0x31ab, _0x2fa835 = _0x40b6c2(_0x3fdf55(0xe5), _0x3fdf55(a0_0x10e359._0x3550fe));
-                let _0xe59ceb = _0x5f3b7d(_0x2a1c6f, _0xb3196f);
-                const _0x241e5a = _0xe59ceb[_0x3fdf55(0x111)](_0xeadb87 => _0xeadb87['key'] === 'brand' && !_0xeadb87[_0x3fdf55(0xa7)]);
-                _0x241e5a && (_0xe59ceb = _0xe59ceb['filter'](_0x2169e2 => _0x2169e2[_0x3fdf55(0x152)] === _0x3fdf55(0x150)));
-                const _0x2e5077 = _0x241e5a ? [] : _0x3652dc(_0xb3196f), _0x4a36af = _0xe59ceb[_0x3fdf55(a0_0x10e359._0x52b63a)](_0x509f1f => !_0x509f1f[_0x3fdf55(0xa7)]), _0x22c1c3 = _0x4a36af ? _0x4a36af['label'][_0x3fdf55(a0_0x10e359._0x108dc9)]() : _0x3fdf55(a0_0x10e359._0x2463d5);
-                _0xe59ceb[_0x3fdf55(0x128)]((_0x1f48cc, _0xad3aa) => {
-                    const a0_0x1d795f = {
-                            _0x1409e3: 0x122,
-                            _0x480478: 0xc9,
-                            _0xc6fe9d: 0xfa,
-                            _0xa7e7ac: 0xc6,
-                            _0x3c5518: 0x12f,
-                            _0x4907fd: 0x131
-                        }, _0x2d1c4d = _0x3fdf55, _0x2e6e38 = _0x40b6c2(_0x2d1c4d(a0_0x1d993f._0x1907f8), 'field\x20st');
-                    _0x2e6e38[_0x2d1c4d(a0_0x1d993f._0x46c983)][_0x2d1c4d(0x16e)](_0x2d1c4d(a0_0x1d993f._0x5575bc), String(_0xad3aa)), _0x2e6e38[_0x2d1c4d(a0_0x1d993f._0x212600)](_0x40b6c2(_0x2d1c4d(a0_0x1d993f._0x1907f8), _0x2d1c4d(a0_0x1d993f._0x4d827a), _0x1f48cc['label'][_0x2d1c4d(0x14e)]()));
-                    const _0x405819 = _0x40b6c2(_0x2d1c4d(a0_0x1d993f._0x1907f8), _0x2d1c4d(a0_0x1d993f._0x40fe5a));
-                    _0x1f48cc[_0x2d1c4d(0x106)][_0x2d1c4d(a0_0x1d993f._0x165b50)]((_0x2b3473, _0x43e19b) => {
-                        const _0x231f37 = _0x2d1c4d, _0x3d4f96 = _0x40b6c2(_0x231f37(a0_0x1d795f._0x1409e3), _0x231f37(a0_0x1d795f._0x480478));
-                        _0x3d4f96['style'][_0x231f37(0x16e)](_0x231f37(a0_0x1d795f._0xc6fe9d), _0x43e19b), _0x3d4f96[_0x231f37(a0_0x1d795f._0xa7e7ac)](_0x231f37(0xd2), _0x1f48cc[_0x231f37(0xa7)] === _0x2b3473 ? _0x231f37(0x10a) : _0x231f37(0x165)), _0x1f48cc[_0x231f37(0x152)] === 'color' ? _0x3d4f96[_0x231f37(0xf1)](_0x40b6c2(_0x231f37(0xef), 'sw')) : _0x3d4f96[_0x231f37(0x163)][_0x231f37(0x120)] = _0x231f37(0xdc), _0x3d4f96[_0x231f37(0xf1)](document[_0x231f37(a0_0x1d795f._0x3c5518)](_0x2b3473)), _0x3d4f96[_0x231f37(a0_0x1d795f._0x4907fd)] = () => {
-                            const _0x466680 = _0x231f37;
-                            _0x1f48cc[_0x466680(0x152)] === _0x466680(0x150) ? (_0x2086c3(_0x2b3473), _0x2a1c6f = {}) : _0x2a1c6f[_0x1f48cc['key']] = _0x2b3473, _0x5c02c4();
-                        }, _0x405819['appendChild'](_0x3d4f96);
-                    }), !_0x1f48cc[_0x2d1c4d(a0_0x1d993f._0x6d6ef7)][_0x2d1c4d(0xfe)] ? _0x2e6e38['appendChild'](_0x40b6c2('div', _0x2d1c4d(0xcc), _0x2d1c4d(a0_0x1d993f._0x2e8ff1) + _0x1f48cc[_0x2d1c4d(a0_0x1d993f._0x9fbf5c)][_0x2d1c4d(a0_0x1d993f._0x49c7e3)]() + _0x2d1c4d(a0_0x1d993f._0x5b13d9))) : _0x2e6e38[_0x2d1c4d(a0_0x1d993f._0x212600)](_0x405819), _0x2fa835[_0x2d1c4d(0xf1)](_0x2e6e38);
-                });
-                const {
-                        entries: _0x30ffc9,
-                        missingItems: _0x371118,
-                        hasPending: _0x4c393a
-                    } = _0x4759a7(_0x2e5077, _0x2a1c6f), _0xea525a = _0x2e5077[_0x3fdf55(a0_0x10e359._0x208500)], _0x587d3d = _0x30ffc9[_0x3fdf55(0xcd)](_0x5b7370 => _0x5b7370[_0x3fdf55(0xa4)] === _0x3fdf55(0xd6))[_0x3fdf55(a0_0x10e359._0x208500)], _0x34e9a7 = _0x30ffc9[_0x3fdf55(0xcd)](_0x4e7a44 => _0x4e7a44['state'] === 'ok')[_0x3fdf55(a0_0x10e359._0x208500)], _0x5b76e4 = _0x30ffc9[_0x3fdf55(a0_0x10e359._0x2f09b5)](_0x4d5682 => _0x4d5682[_0x3fdf55(0xa4)] === _0x3fdf55(0xfc))['length'], _0x3dd840 = _0x40b6c2(_0x3fdf55(0xe5), 'summary\x20st');
-                _0x3dd840[_0x3fdf55(a0_0x10e359._0x39d8a8)]['setProperty'](_0x3fdf55(a0_0x10e359._0x2a47da), '1');
-                const _0x15b9ba = _0x40b6c2(_0x3fdf55(a0_0x10e359._0x247fa2), 'sum-top'), _0x3703da = _0x40b6c2(_0x3fdf55(a0_0x10e359._0x28b32f), '', 'BOM\x20status'), _0x3f9b25 = _0x40b6c2('b', '', _0x34e9a7 + _0x3fdf55(0xe2) + _0xea525a);
-                _0x15b9ba[_0x3fdf55(a0_0x10e359._0x373278)](_0x3703da), _0x15b9ba[_0x3fdf55(a0_0x10e359._0x22ab8c)](_0x3f9b25), _0x3dd840[_0x3fdf55(0xf1)](_0x15b9ba);
-                const _0xdb8ca1 = _0x40b6c2('div', 'bar'), _0x5217ac = _0xea525a ? Math[_0x3fdf55(a0_0x10e359._0x3ae612)](_0x34e9a7 / _0xea525a * 0x64) : 0x0, _0x24aafe = _0x40b6c2('i');
-                _0x24aafe[_0x3fdf55(0x163)][_0x3fdf55(0xc8)] = _0x5217ac + '%', _0xdb8ca1[_0x3fdf55(a0_0x10e359._0x22ab8c)](_0x24aafe), _0x3dd840[_0x3fdf55(0xf1)](_0xdb8ca1), _0x2fa835[_0x3fdf55(0xf1)](_0x3dd840);
-                if (_0x2e5077[_0x3fdf55(0xfe)] >= 0x5) {
-                    const _0x13ddbd = _0x40b6c2(_0x3fdf55(0xe5), _0x3fdf55(a0_0x10e359._0x30e114));
-                    _0x13ddbd[_0x3fdf55(0x163)]['setProperty'](_0x3fdf55(a0_0x10e359._0x833985), '2'), _0x13ddbd['appendChild'](_0x190c7b(_0x3fdf55(a0_0x10e359._0x5d4fb8), 0x10));
-                    const _0x2b47c5 = document[_0x3fdf55(a0_0x10e359._0x4ad3e8)](_0x3fdf55(0xb1));
-                    _0x2b47c5[_0x3fdf55(0xea)] = 'search', _0x2b47c5[_0x3fdf55(a0_0x10e359._0x5ce558)] = _0x3fdf55(0x113), _0x2b47c5['autocomplete'] = _0x3fdf55(a0_0x10e359._0x4945b7), _0x13ddbd[_0x3fdf55(a0_0x10e359._0x373278)](_0x2b47c5), _0x2fa835[_0x3fdf55(a0_0x10e359._0x373278)](_0x13ddbd), _0x2b47c5[_0x3fdf55(0xe0)](_0x3fdf55(0xb1), () => {
-                        const a0_0x5f08df = { _0x380035: 0x15a }, _0x2dea9a = _0x3fdf55, _0x251eb0 = _0x595b62(_0x2b47c5[_0x2dea9a(0xa7)]);
-                        _0x2fa835['querySelectorAll'](_0x2dea9a(a0_0x3881cf._0x5c0fe4))[_0x2dea9a(a0_0x3881cf._0xaf0a8)](_0x9b9cb5 => {
-                            const _0x44069d = _0x2dea9a, _0x28c29a = _0x595b62(_0x9b9cb5[_0x44069d(0xac)](_0x44069d(a0_0x5f08df._0x380035))?.[_0x44069d(0x13a)]);
-                            _0x9b9cb5[_0x44069d(0xe1)] = _0x251eb0 && !_0x28c29a[_0x44069d(0xd0)](_0x251eb0);
-                        });
-                    });
-                }
-                const _0x37ccce = _0x40b6c2(_0x3fdf55(0xe5), _0x3fdf55(0xb7));
-                _0x37ccce[_0x3fdf55(0x163)][_0x3fdf55(0x16e)](_0x3fdf55(a0_0x10e359._0x833985), '3');
-                if (!_0x2e5077[_0x3fdf55(a0_0x10e359._0x208500)]) {
-                    const _0x5ab7d4 = _0x40b6c2('div', _0x3fdf55(a0_0x10e359._0x401676));
-                    _0x5ab7d4[_0x3fdf55(0xf1)](_0x190c7b(_0x3fdf55(a0_0x10e359._0x27e7a3), 0x18)), _0x5ab7d4[_0x3fdf55(a0_0x10e359._0x4689bb)](document[_0x3fdf55(a0_0x10e359._0x218220)](_0x241e5a ? _0x3fdf55(0xba) : _0x3fdf55(0x11d))), _0x37ccce[_0x3fdf55(a0_0x10e359._0x45b726)](_0x5ab7d4);
-                } else
-                    _0x30ffc9[_0x3fdf55(0x128)]((_0x2f312b, _0x2c4e98) => {
-                        const _0x2cb9d4 = _0x3fdf55;
-                        if (_0x2f312b[_0x2cb9d4(a0_0x1288a7._0xd4b2b8)] === _0x2cb9d4(0xd6)) {
-                            const _0x220f11 = { 'item_name': _0x2f312b['raw'][_0x2cb9d4(0xea)] ? _0x2f312b[_0x2cb9d4(0x14b)]['type'] + _0x2cb9d4(a0_0x1288a7._0x551c5b) + _0x22c1c3 : 'Select\x20a\x20' + _0x22c1c3 }, _0x3c598e = _0x1d4a4c(_0x220f11, 'pending', _0x2c4e98, 'Select\x20' + _0x22c1c3);
-                            _0x3c598e[_0x2cb9d4(0x169)] = !![], _0x37ccce['appendChild'](_0x3c598e);
-                            return;
-                        }
-                        _0x37ccce[_0x2cb9d4(a0_0x1288a7._0x14beb2)](_0x1d4a4c(_0x2f312b['resolved'], _0x2f312b[_0x2cb9d4(a0_0x1288a7._0xd4b2b8)], _0x2c4e98));
-                    });
-                _0x2fa835[_0x3fdf55(0xf1)](_0x37ccce);
-                const _0xd4ae4b = _0x40b6c2('div', 'actions'), _0x5079e4 = _0x40b6c2('button', _0x3fdf55(a0_0x10e359._0x3282ad));
-                _0x5079e4['style'][_0x3fdf55(a0_0x10e359._0xf0192)]('--i', '4');
-                if (_0x4c393a || _0x241e5a)
-                    _0x5079e4['disabled'] = !![], _0x5079e4[_0x3fdf55(a0_0x10e359._0x19207a)](_0x190c7b('bang', 0x10)), _0x5079e4[_0x3fdf55(a0_0x10e359._0x271927)](document['createTextNode'](_0x3fdf55(a0_0x10e359._0x5bc384) + _0x22c1c3 + _0x3fdf55(0x15f)));
-                else
-                    !_0x5b76e4 ? (_0x5079e4[_0x3fdf55(0x169)] = !![], _0x2e5077[_0x3fdf55(a0_0x10e359._0x53b7aa)] && _0x5079e4['classList'][_0x3fdf55(a0_0x10e359._0x7942df)](_0x3fdf55(a0_0x10e359._0x2764a3)), _0x5079e4['appendChild'](_0x190c7b(_0x3fdf55(a0_0x10e359._0x4ef2ff), 0x10)), _0x5079e4[_0x3fdf55(a0_0x10e359._0x403b4d)](document[_0x3fdf55(0x12f)](_0x2e5077['length'] ? _0x3fdf55(a0_0x10e359._0x3f43b2) : _0x3fdf55(0x121)))) : (_0x5079e4[_0x3fdf55(0xf1)](_0x190c7b('check', 0x10)), _0x5079e4[_0x3fdf55(0xf1)](document[_0x3fdf55(0x12f)](_0x3fdf55(a0_0x10e359._0x48784d) + _0x5b76e4 + '\x20' + (_0xb3196f === 'STICKER' ? _0x3fdf55(0xae) : 'Label') + (_0x5b76e4 === 0x1 ? '' : 's'))));
-                _0x5079e4[_0x3fdf55(0x131)] = async () => {
-                    const _0x4c1412 = _0x3fdf55;
-                    if (_0x4c393a || !_0x371118['length'])
-                        return;
-                    const _0x4ca982 = _0x26d84a(_0xb3196f, _0x371118);
-                    if (!_0x4ca982['ok']) {
-                        _0x2def89(_0x4ca982[_0x4c1412(0xee)], _0x4c1412(0xee));
-                        return;
-                    }
-                    const _0x2e8b60 = _0x4ca982[_0x4c1412(a0_0x26d9df._0x3a457)];
-                    _0x5079e4[_0x4c1412(0x169)] = !![], _0x5079e4[_0x4c1412(0x119)] = '', _0x5079e4['appendChild'](_0x40b6c2(_0x4c1412(a0_0x26d9df._0x53de3c), _0x4c1412(0xf8))), _0x5079e4[_0x4c1412(0xf1)](document[_0x4c1412(a0_0x26d9df._0x4210d7)](_0x4c1412(a0_0x26d9df._0x2e2951))), await _0xb9a61e(_0xb3196f, _0x2e8b60, {
-                        'closePopup': _0x15fa28,
-                        'showToast': _0x2def89
-                    });
-                }, _0xd4ae4b[_0x3fdf55(a0_0x10e359._0x3f8e78)](_0x5079e4), _0x2fa835[_0x3fdf55(a0_0x10e359._0x373278)](_0xd4ae4b), _0x31b94d(_0x5e3849, _0x2fa835, {
-                    'subtitle': _0x241e5a ? _0x3fdf55(a0_0x10e359._0x48e83e) : _0x34e9a7 + '\x20present\x20·\x20' + (_0x5b76e4 + '\x20missing') + (_0x587d3d ? '\x20·\x20' + _0x587d3d + _0x3fdf55(0xd9) : ''),
-                    'mode': _0x3fdf55(0x159),
-                    'onBack': _0x48a6fb,
-                    'backLabel': _0x3fdf55(a0_0x10e359._0x14bf04)
-                });
+        const _0x37ccce = _0x40b6c2("div", "list st");
+        _0x37ccce.style.setProperty("--i", "3");
+        if (!_0x2e5077.length) {
+          const _0x5ab7d4 = _0x40b6c2("div", "empty");
+          _0x5ab7d4.appendChild(_0x190c7b("dots", 24));
+          _0x5ab7d4.appendChild(document.createTextNode(_0x241e5a ? "Choose a brand to see its materials." : "No materials configured for this category."));
+          _0x37ccce.appendChild(_0x5ab7d4);
+        } else {
+          _0x30ffc9.filter(_0xentry => _0xentry.state !== "excluded").forEach((_0x2f312b, _0x2c4e98) => {
+            if (_0x2f312b.state === "pending") {
+              const _0x220f11 = {
+                item_name: _0x2f312b.raw.type ? _0x2f312b.raw.type + " requires a " + _0x22c1c3 : "Select a " + _0x22c1c3
+              };
+              const _0x3c598e = _0x1d4a4c(_0x220f11, "pending", _0x2c4e98, "Select " + _0x22c1c3);
+              _0x3c598e.disabled = true;
+              _0x37ccce.appendChild(_0x3c598e);
+              return;
             }
-            _0x5c02c4();
+            _0x37ccce.appendChild(_0x1d4a4c(_0x2f312b.resolved, _0x2f312b.state, _0x2c4e98));
+          });
         }
-        _0x16d98b['onclick'] = _0x48a6fb, console[_0x90d01b(0x147)]('✅\x20Material\x20Assistant\x20injected\x20with\x20modern\x20UI.');
-    };
-}()));
-function a0_0x31ab(_0x90657, _0xc1433f) {
-    _0x90657 = _0x90657 - 0x9f;
-    const _0x4ea403 = a0_0x4ea4();
-    let _0x31ab47 = _0x4ea403[_0x90657];
-    return _0x31ab47;
-}
-function a0_0x4ea4() {
-    const _0x1eabcc = [
-        'empty',
-        '8px',
-        'raw',
-        'keyup',
-        'Back',
-        'toUpperCase',
-        '21jATyzM',
-        'brand',
-        'toast\x20',
-        'key',
-        'attachShadow',
-        'Sticker\x20materials',
-        'navbtn',
-        'view',
-        '\x20in',
-        'classList',
-        'push',
-        '.name',
-        '</svg>',
-        '\x20stroke-width=\x222\x22\x20stroke-linecap=\x22round\x22\x20stroke-linejoin=\x22round\x22\x20aria-hidden=\x22true\x22>',
-        'appicon\x20sticker',
-        'item_name',
-        '\x20First',
-        '<circle\x20cx=\x225\x22\x20cy=\x2212\x22\x20r=\x221\x22/>',
-        '270960MvDsbw',
-        '.row',
-        'style',
-        '<path\x20d=\x22M9.5\x2016.5s.9\x201\x202.5\x201\x202.5-1\x202.5-1\x22/>',
-        'false',
-        'offsetHeight',
-        '775808WxAqey',
-        'STICKER',
-        'disabled',
-        'button:not(:disabled),\x20input,\x20select',
-        'add',
-        'marginLeft',
-        '<path\x20d=\x22M8.5\x2013h.01\x22/>',
-        'setProperty',
-        'Label\x20materials',
-        'Brand:\x20',
-        '<path\x20d=\x22M12\x206v7\x22/>',
-        'assign',
-        'sub',
-        'state',
-        'tag',
-        '\x20Select\x20a\x20',
-        'value',
-        'scrollTop',
-        '1125416JfikvO',
-        '<circle\x20cx=\x227.5\x22\x20cy=\x227.5\x22\x20r=\x22.6\x22\x20fill=\x22currentColor\x22/>',
-        'Material\x20Assistant',
-        'querySelector',
-        'chips',
-        'Sticker',
-        'keydown',
-        'LAUNCHER_CSS',
-        'input',
-        'createElement',
-        'querySelectorAll',
-        '<path\x20d=\x22M15.5\x2013h.01\x22/>',
-        '\x20All\x20Materials\x20Present',
-        'height',
-        'list\x20st',
-        'dots',
-        '\x20options\x20configured\x20for\x20this\x20buyer.',
-        'Choose\x20a\x20brand\x20to\x20see\x20its\x20materials.',
-        '\x22\x20height=\x22',
-        '70245IqiywP',
-        'BOM\x20Material\x20Manager',
-        'Select\x20a\x20brand\x20to\x20begin',
-        'tile-name',
-        'activeElement',
-        'BKAssist',
-        'loading',
-        'tile-meta',
-        'welcome-sub',
-        'toLowerCase',
-        'setAttribute',
-        'replaceWith',
-        'width',
-        'chip',
-        'btn\x20primary\x20st',
-        'right',
-        'note',
-        'filter',
-        '<div\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20class=\x22toast-wrap\x22\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20aria-live=\x22polite\x22>\x0a\x20\x20\x20\x20\x20\x20\x20\x20</div>',
-        'keypress',
-        'includes',
-        'Select\x20a\x20category\x20to\x20check\x20your\x20BOM',
-        'aria-checked',
-        'bang',
-        '<style>',
-        'remove',
-        'pending',
-        'enter-push',
-        'round',
-        '\x20waiting',
-        'No\x20',
-        '<path\x20d=\x22m21\x2021-4.3-4.3\x22/>',
-        '0\x2013px',
-        'label',
-        '\x20requires\x20a\x20',
-        'field-label',
-        'addEventListener',
-        'hidden',
-        '\x20/\x20',
-        'check',
-        'Escape',
-        'div',
-        '</div>',
-        'className',
-        'stagger',
-        'color',
-        'type',
-        'welcome-title',
-        'focus',
-        'indexOf',
-        'error',
-        'span',
-        'target',
-        'appendChild',
-        'click',
-        '<div\x20class=\x22view\x22></div>',
-        'done',
-        'bk-icloud-launch-style',
-        '\x20Starting...',
-        '482353pyxUcb',
-        'spin',
-        'Select\x20a\x20brand',
-        '--i',
-        'dot',
-        'missing',
-        'Buyer:\x20',
-        'length',
-        '705790MoAJAc',
-        'getElementById',
-        '<circle\x20cx=\x2212\x22\x20cy=\x2212\x22\x20r=\x221\x22/>',
-        'payload',
-        'stopPropagation',
-        '.toast-wrap',
-        'placeholder',
-        'options',
-        'find',
-        'auto',
-        'ArrowDown',
-        'true',
-        'user',
-        '<path\x20d=\x22M18\x206\x206\x2018M6\x206l12\x2012\x22/>',
-        '2924382ufeVqj',
-        '<path\x20d=\x22M20\x206\x209\x2017l-5-5\x22/>',
-        'off',
-        'open',
-        'some',
-        'name',
-        'Search\x20materials...',
-        '<path\x20d=\x22M12.586\x202.586A2\x202\x200\x200\x200\x2011.172\x202H4a2\x202\x200\x200\x200-2\x202v7.172a2\x202\x200\x200\x200\x20.586\x201.414l8.704\x208.704a2.426\x202.426\x200\x200\x200\x203.42\x200l6.58-6.58a2.426\x202.426\x200\x200\x200\x200-3.42z\x22/>',
-        'tagName',
-        'INPUT',
-        'Choose\x20material\x20category',
-        '<div\x20class=\x22backdrop\x22>',
-        'innerHTML',
-        'BOM\x20material\x20assistant',
-        '<div\x20class=\x22box\x22\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20role=\x22dialog\x22\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20aria-modal=\x22true\x22\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20aria-labelledby=\x22bk-title\x22\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20tabindex=\x22-1\x22>',
-        'tile\x20st',
-        'No\x20materials\x20configured\x20for\x20this\x20category.',
-        'mid',
-        'search\x20st',
-        'padding',
-        '\x20No\x20Materials\x20Configured',
-        'button',
-        'preventDefault',
-        'Tab',
-        'Header\x20UL\x20not\x20found.',
-        'success',
-        '<path\x20d=\x22m15\x2018-6-6\x206-6\x22/>',
-        'forEach',
-        'contains',
-        'title',
-        '<svg\x20width=\x22',
-        'ArrowUp',
-        'bk-material-btn',
-        'shiftKey',
-        'createTextNode',
-        'head',
-        'onclick',
-        '<circle\x20cx=\x2219\x22\x20cy=\x2212\x22\x20r=\x221\x22/>',
-        'none',
-        'Labels',
-        '<circle\x20cx=\x2211\x22\x20cy=\x2211\x22\x20r=\x227\x22/>',
-        '.box',
-        'bk-ic-launch',
-        'row\x20',
-        'mountUI',
-        'textContent',
-        '.backdrop',
-        'Select\x20color',
-        'Missing',
-        'toast',
-        'bk-material-overlay',
-        'welcome\x20st',
-        'body',
-        '\x20Add\x20',
-        'search',
-        'sticker',
-        '#AsstCtrlMainDiv_input_item\x20>\x20div.panel-heading\x20>\x20ul',
-        'hint\x20st',
-        'log',
-        'THEME_CSS'
-    ];
-    a0_0x4ea4 = function () {
-        return _0x1eabcc;
-    };
-    return a0_0x4ea4();
-}
+        _0x2fa835.appendChild(_0x37ccce);
+        const _0xd4ae4b = _0x40b6c2("div", "actions");
+        const _0x5079e4 = _0x40b6c2("button", "btn primary st");
+        _0x5079e4.style.setProperty("--i", "4");
+        if (_0x4c393a || _0x241e5a) {
+          _0x5079e4.disabled = true;
+          _0x5079e4.appendChild(_0x190c7b("bang", 16));
+          _0x5079e4.appendChild(document.createTextNode(" Select a " + _0x22c1c3 + " First"));
+        } else if (!_0x5b76e4) {
+          _0x5079e4.disabled = true;
+          if (_0x2e5077.length) {
+            _0x5079e4.classList.add("done");
+          }
+          _0x5079e4.appendChild(_0x190c7b("check", 16));
+          _0x5079e4.appendChild(document.createTextNode(_0x2e5077.length ? " All Materials Present" : " No Materials Configured"));
+        } else {
+          _0x5079e4.appendChild(_0x190c7b("check", 16));
+          _0x5079e4.appendChild(document.createTextNode(" Add " + _0x5b76e4 + " " + (_0xb3196f === "STICKER" ? "Sticker" : "Label") + (_0x5b76e4 === 1 ? "" : "s")));
+        }
+        _0x5079e4.onclick = async () => {
+          if (_0x4c393a || !_0x371118.length) {
+            return;
+          }
+          const _0x4ca982 = _0x26d84a(_0xb3196f, _0x371118);
+          if (!_0x4ca982.ok) {
+            _0x2def89(_0x4ca982.error, "error");
+            return;
+          }
+          const _0x2e8b60 = _0x4ca982.payload;
+          _0x5079e4.disabled = true;
+          _0x5079e4.innerHTML = "";
+          _0x5079e4.appendChild(_0x40b6c2("span", "spin"));
+          _0x5079e4.appendChild(document.createTextNode(" Starting..."));
+          await _0xb9a61e(_0xb3196f, _0x2e8b60, {
+            closePopup: _0x15fa28,
+            showToast: _0x2def89
+          });
+        };
+        _0xd4ae4b.appendChild(_0x5079e4);
+        _0x2fa835.appendChild(_0xd4ae4b);
+        _0x31b94d(_0x5e3849, _0x2fa835, {
+          subtitle: _0x241e5a ? "Select a brand" : _0x34e9a7 + " present · " + (_0x5b76e4 + " missing") + (_0x587d3d ? " · " + _0x587d3d + " waiting" : ""),
+          mode: "push",
+          onBack: _0x48a6fb,
+          backLabel: "Back"
+        });
+      }
+      _0x5c02c4();
+    }
+    _0x16d98b.onclick = _0x48a6fb;
+    console.log("✅ Material Assistant injected with modern UI.");
+  };
+})();
