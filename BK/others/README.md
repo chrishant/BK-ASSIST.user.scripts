@@ -7,7 +7,6 @@ Small BK helper scripts and their console/bookmarklet loaders.
 ```text
 others/
 ├── scripts/   Main script files
-├── usage/     Short console/bookmarklet loaders
 └── misc/      Small one-off snippets
 ```
 
@@ -39,5 +38,3 @@ fetch('https://raw.githubusercontent.com/chrishant/BK-ASSIST.user.scripts/main/B
 ```js
 fetch('https://raw.githubusercontent.com/chrishant/BK-ASSIST.user.scripts/main/BK/others/scripts/redi-pop.js').then(r=>r.text()).then(c=>new Function(c)())
 ```
-
-The files in `usage/` contain the same loaders in bookmarklet form.
